@@ -10,8 +10,11 @@ import os
 import time
 import logging
 import colorlog
+from rich.console import Console
 from logging.handlers import RotatingFileHandler
 from datetime import datetime
+
+console = Console()
 
 from fix3_kill_switch   import RiskManager
 from fix4_vwap_correct  import calculate_indicators_corrected
@@ -198,7 +201,8 @@ while True:
 
     configs = [f for f in os.listdir(MODEL_DIR) if f.startswith("config_")]
 
-    for f in configs:
+    with console.status("[bold green]⚡ SNIPER AI: BALAYAGE DES MARCHÉS...[/bold green]", spinner="matrix"):
+        for f in configs:
         symbol = f.replace("config_", "").replace(".pkl", "")
 
         if ERROR_COUNTS.get(symbol, 0) >= MAX_SYMBOL_ERRORS:

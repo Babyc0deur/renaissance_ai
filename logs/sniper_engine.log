@@ -8381,3 +8381,32 @@ ValueError: Cannot set a DataFrame with multiple columns to the single column cu
 2026-04-15 15:43:17,895 | INFO     | Trade enregistré — total aujourd'hui: 119
 2026-04-15 15:44:10,224 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
 2026-04-15 15:53:13,632 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 15:53:29,656 | INFO     | RiskManager initialisé | Solde: 102965.38$ | Limite perte jour: 1.0% ou 1000.0$ | Drawdown max: 10.0%
+2026-04-15 15:53:29,656 | INFO     | === MOTEUR SNIPER AI v2 DÉMARRÉ ===
+2026-04-15 15:53:31,171 | INFO     | Modèle AUDCHF (re)chargé.
+2026-04-15 15:53:31,341 | INFO     | Modèle CADJPY (re)chargé.
+2026-04-15 15:53:31,415 | INFO     | LEVIER COMPTE : 1:100
+2026-04-15 15:53:31,749 | INFO     | TRADE OUVERT | CADJPY | BUY | lot=3.27 | mode=0
+2026-04-15 15:53:31,995 | INFO     | SL/TP APPLIQUES | CADJPY | SL=115.643 TP=115.863
+2026-04-15 15:53:31,999 | INFO     | Trade enregistré — total aujourd'hui: 120
+2026-04-15 15:53:32,078 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-15 15:53:32,224 | INFO     | Modèle EURUSD (re)chargé.
+2026-04-15 15:53:32,584 | INFO     | TRADE OUVERT | EURUSD | BUY | lot=2.05 | mode=0
+2026-04-15 15:53:32,948 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.17949 TP=1.18169
+2026-04-15 15:53:32,950 | INFO     | Trade enregistré — total aujourd'hui: 121
+2026-04-15 15:53:33,045 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-15 15:53:33,421 | INFO     | TRADE OUVERT | GBPAUD | BUY | lot=2.87 | mode=0
+2026-04-15 15:53:33,590 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.89411 TP=1.89631
+2026-04-15 15:53:33,592 | INFO     | Trade enregistré — total aujourd'hui: 122
+2026-04-15 15:53:33,660 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-15 15:53:34,012 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=3.48 | mode=0
+2026-04-15 15:53:34,265 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29582 TP=2.29802
+2026-04-15 15:53:34,267 | INFO     | Trade enregistré — total aujourd'hui: 123
+2026-04-15 15:53:44,312 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-15 15:54:13,634 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 15:55:13,636 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 15:56:13,637 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 15:57:13,638 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 15:58:13,642 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 15:59:13,643 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:00:13,645 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
