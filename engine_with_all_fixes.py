@@ -55,22 +55,22 @@ ERROR_COUNTS = {}
 MAX_SYMBOL_ERRORS = 10
 
 risk = RiskManager(
-    max_daily_loss_pct=1.0,
-    max_daily_loss_fixed=1000.0,
+    max_daily_loss_pct=4.0,
+    max_daily_loss_fixed=400.0,
     max_drawdown_pct=10.0,
     max_open_trades=1000,
     max_trades_per_day=1000
 )
 
 
-def compute_lot_size(symbol: str, sl_pips: int = 50) -> float:
+def compute_lot_size(symbol: str, sl_pips: int = 100) -> float:
     acc  = mt5.account_info()
     info = mt5.symbol_info(symbol)
     if acc is None or info is None:
         return 0.01
 
-    # Prudence : risque de 0.10% par defaut
-    risk_percent = 0.0010
+    # Prudence : risque de 0.05% par defaut
+    risk_percent = 0.001
     risk_amount = acc.balance * risk_percent
     
     # Log levier au premier pass
@@ -115,9 +115,9 @@ def open_trade(symbol: str, side: int):
     price = round(tick.ask if side == mt5.ORDER_TYPE_BUY else tick.bid, digits)
     
     # Respect du stops_level (distance minimale imposee par le broker)
-    min_dist = max(info.trade_stops_level, 50) * info.point
-    sl_dist  = max(50 * info.point, min_dist)
-    tp_dist  = max(170 * info.point, min_dist * 2)
+    min_dist = max(info.trade_stops_level, 100) * info.point
+    sl_dist  = max(100 * info.point, min_dist)
+    tp_dist  = max(350 * info.point, min_dist * 2)
 
     sl    = round(price - sl_dist if side == mt5.ORDER_TYPE_BUY else price + sl_dist, digits)
     tp    = round(price + tp_dist if side == mt5.ORDER_TYPE_BUY else price - tp_dist, digits)
@@ -180,9 +180,15 @@ def open_trade(symbol: str, side: int):
 
 
 # ─── Démarrage ────────────────────────────────────────────────────────
-if not mt5.initialize(MT5_PATH):
-    logger.critical(f"Échec MT5 : {mt5.last_error()}")
-    raise SystemExit(1)
+LOGIN    = 12010591
+PASSWORD = "Ps!3BU[1Y"
+SERVER   = "FundingPips2-SIM"
+
+if not mt5.initialize(path=MT5_PATH, login=LOGIN, password=PASSWORD, server=SERVER):
+    logger.critical(f"Échec MT5 (Login) : {mt5.last_error()}")
+    if not mt5.login(LOGIN, password=PASSWORD, server=SERVER):
+        logger.critical(f"Second échec Login : {mt5.last_error()}")
+        raise SystemExit(1)
 
 risk.initialize()
 logger.info("=== MOTEUR SNIPER AI v2 DÉMARRÉ ===")
