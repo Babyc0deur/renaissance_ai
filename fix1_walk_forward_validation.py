@@ -19,7 +19,7 @@ warnings.filterwarnings("ignore")
 MT5_PATH = r"C:\Program Files\MetaTrader 5\terminal64.exe"
 MODEL_DIR = "models_storage"
 TRAIN_SAMPLES = 30000
-TIMEFRAMES = {"M1": mt5.TIMEFRAME_M1, "M5": mt5.TIMEFRAME_M5}
+TIMEFRAMES = {"M5": mt5.TIMEFRAME_M5, "M15": mt5.TIMEFRAME_M15}
 
 # ─── Paramètres walk-forward ─────────────────────────────────────────
 TRAIN_RATIO = 0.70   # 70% des données pour entraîner
@@ -94,11 +94,11 @@ def walk_forward_evaluate(df, features_list, n_splits=5):
         win_rate = (preds == y_test).mean() * 100
 
         # Simulation sur données de TEST uniquement
-        trades, equity = [], [100000.0]
+        trades, equity = [], [10000.0]
         for t, p in zip(y_test, preds):
             if p == 1:
                 # res = 60.0 if t == 1 else -30.0   # Ratio 1:2 réaliste (SL 30 pips, TP 60 pips par exemple)
-                res = 150.0 if t == 1 else -50.0  # Ratio 1:2 réaliste (SL 30 pips, TP 60 pips par exemple)
+                res = 250.0 if t == 1 else -90.0  # Ratio 1:2 réaliste (SL 30 pips, TP 60 pips par exemple)
                 trades.append(res)
                 equity.append(equity[-1] + res)
 

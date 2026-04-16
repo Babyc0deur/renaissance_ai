@@ -11,7 +11,7 @@ from datetime import datetime
 from fix4_vwap_correct import calculate_indicators_corrected
 
 # Configuration digne d'un centre de commandement
-st.set_page_config(page_title="QUANT BOT v1.0 | HUD", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="RENAISSANCE AI v1.0 | HUD", layout="wide", initial_sidebar_state="collapsed")
 
 # ─── THEME TACTIQUE (CSS Glow & Deep Dark) ──────────────────────────
 st.markdown("""

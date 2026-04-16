@@ -9308,3 +9308,139 @@ ValueError: Cannot set a DataFrame with multiple columns to the single column cu
 2026-04-16 06:52:20,358 | INFO     | TRADE OUVERT | GBPCHF | BUY | lot=0.07 | mode=0
 2026-04-16 06:52:20,547 | INFO     | SL/TP APPLIQUES | GBPCHF | SL=1.05931 TP=1.06281
 2026-04-16 06:52:20,549 | INFO     | Trade enregistré — total aujourd'hui: 11
+2026-04-16 06:53:35,307 | INFO     | RiskManager initialisé | Solde: 9669.52$ | Limite perte jour: 4.0% ou 400.0$ | Drawdown max: 10.0%
+2026-04-16 06:53:35,307 | INFO     | === MOTEUR SNIPER AI v2 DÉMARRÉ ===
+2026-04-16 06:53:37,874 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 06:53:38,010 | INFO     | Modèle AUDCHF (re)chargé.
+2026-04-16 06:53:38,146 | INFO     | Modèle AUDJPY (re)chargé.
+2026-04-16 06:53:38,298 | INFO     | Modèle AUDNZD (re)chargé.
+2026-04-16 06:53:38,461 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-16 06:53:38,624 | INFO     | Modèle CADCHF (re)chargé.
+2026-04-16 06:53:38,749 | INFO     | Modèle CADJPY (re)chargé.
+2026-04-16 06:53:38,890 | INFO     | Modèle CHFJPY (re)chargé.
+2026-04-16 06:53:39,021 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-16 06:53:39,176 | INFO     | Modèle EURUSD (re)chargé.
+2026-04-16 06:53:39,341 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-16 06:53:39,469 | INFO     | Modèle NZDCAD (re)chargé.
+2026-04-16 06:53:39,631 | INFO     | Modèle NZDCHF (re)chargé.
+2026-04-16 06:53:39,876 | INFO     | Modèle NZDUSD (re)chargé.
+2026-04-16 06:53:40,017 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-16 06:54:11,223 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 06:54:11,618 | INFO     | TRADE OUVERT | NZDCHF | BUY | lot=0.07 | mode=0
+2026-04-16 06:54:11,842 | INFO     | SL/TP APPLIQUES | NZDCHF | SL=0.46068 TP=0.46518
+2026-04-16 06:54:11,843 | INFO     | Trade enregistré — total aujourd'hui: 12
+2026-04-16 06:54:50,148 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.07 | mode=0
+2026-04-16 06:54:50,376 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.78009 TP=0.78459
+2026-04-16 06:54:50,378 | INFO     | Trade enregistré — total aujourd'hui: 13
+2026-04-16 06:55:21,011 | INFO     | TRADE OUVERT | AUDCHF | BUY | lot=0.07 | mode=0
+2026-04-16 06:55:21,309 | INFO     | SL/TP APPLIQUES | AUDCHF | SL=0.5603 TP=0.5648
+2026-04-16 06:55:21,310 | INFO     | Trade enregistré — total aujourd'hui: 14
+2026-04-16 06:55:22,060 | INFO     | TRADE OUVERT | CADCHF | BUY | lot=0.07 | mode=0
+2026-04-16 06:55:22,248 | INFO     | SL/TP APPLIQUES | CADCHF | SL=0.56835 TP=0.57285
+2026-04-16 06:55:22,249 | INFO     | Trade enregistré — total aujourd'hui: 15
+2026-04-16 06:55:23,240 | INFO     | TRADE OUVERT | NZDUSD | BUY | lot=0.09 | mode=0
+2026-04-16 06:55:23,480 | INFO     | SL/TP APPLIQUES | NZDUSD | SL=0.59 TP=0.5945
+2026-04-16 06:55:23,482 | INFO     | Trade enregistré — total aujourd'hui: 16
+2026-04-16 06:55:54,464 | INFO     | TRADE OUVERT | EURCHF | BUY | lot=0.07 | mode=0
+2026-04-16 06:55:54,725 | INFO     | SL/TP APPLIQUES | EURCHF | SL=0.92081 TP=0.92531
+2026-04-16 06:55:54,727 | INFO     | Trade enregistré — total aujourd'hui: 17
+2026-04-16 06:55:56,113 | INFO     | TRADE OUVERT | NZDCAD | BUY | lot=0.13 | mode=0
+2026-04-16 06:55:56,297 | INFO     | SL/TP APPLIQUES | NZDCAD | SL=0.80985 TP=0.81435
+2026-04-16 06:55:56,298 | INFO     | Trade enregistré — total aujourd'hui: 18
+2026-04-16 07:23:48,858 | INFO     | TRADE OUVERT | CHFJPY | BUY | lot=0.15 | mode=0
+2026-04-16 07:23:49,167 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=203.102 TP=203.552
+2026-04-16 07:23:49,169 | INFO     | Trade enregistré — total aujourd'hui: 19
+2026-04-16 07:23:49,805 | INFO     | TRADE OUVERT | EURUSD | BUY | lot=0.09 | mode=0
+2026-04-16 07:23:50,086 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.17866 TP=1.18316
+2026-04-16 07:23:50,088 | INFO     | Trade enregistré — total aujourd'hui: 20
+2026-04-16 07:23:50,590 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=0.16 | mode=0
+2026-04-16 07:23:50,900 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29555 TP=2.30005
+2026-04-16 07:23:50,902 | INFO     | Trade enregistré — total aujourd'hui: 21
+2026-04-16 07:27:24,422 | INFO     | TRADE OUVERT | CADJPY | BUY | lot=0.15 | mode=0
+2026-04-16 07:27:24,626 | INFO     | SL/TP APPLIQUES | CADJPY | SL=115.679 TP=116.129
+2026-04-16 07:27:24,627 | INFO     | Trade enregistré — total aujourd'hui: 22
+2026-04-16 07:29:26,114 | INFO     | TRADE OUVERT | AUDJPY | BUY | lot=0.15 | mode=0
+2026-04-16 07:29:26,337 | INFO     | SL/TP APPLIQUES | AUDJPY | SL=114.049 TP=114.499
+2026-04-16 07:29:26,338 | INFO     | Trade enregistré — total aujourd'hui: 23
+2026-04-16 07:49:06,507 | INFO     | RiskManager initialisé | Solde: 9605.41$ | Limite perte jour: 4.0% ou 400.0$ | Drawdown max: 10.0%
+2026-04-16 07:49:06,508 | INFO     | === MOTEUR SNIPER AI v2 DÉMARRÉ ===
+2026-04-16 07:49:08,904 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 07:49:09,065 | INFO     | Modèle AUDNZD (re)chargé.
+2026-04-16 07:49:09,210 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-16 07:49:09,342 | INFO     | Modèle CHFJPY (re)chargé.
+2026-04-16 07:49:09,419 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 07:49:09,780 | INFO     | TRADE OUVERT | CHFJPY | BUY | lot=0.15 | mode=0
+2026-04-16 07:49:10,019 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=203.038 TP=203.488
+2026-04-16 07:49:10,021 | INFO     | Trade enregistré — total aujourd'hui: 24
+2026-04-16 07:49:10,108 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-16 07:49:10,569 | INFO     | TRADE OUVERT | EURAUD | BUY | lot=0.13 | mode=0
+2026-04-16 07:49:10,754 | INFO     | SL/TP APPLIQUES | EURAUD | SL=1.64066 TP=1.64516
+2026-04-16 07:49:10,756 | INFO     | Trade enregistré — total aujourd'hui: 25
+2026-04-16 07:49:10,838 | INFO     | Modèle EURCAD (re)chargé.
+2026-04-16 07:49:11,270 | INFO     | TRADE OUVERT | EURCAD | BUY | lot=0.13 | mode=0
+2026-04-16 07:49:11,454 | INFO     | SL/TP APPLIQUES | EURCAD | SL=1.61759 TP=1.62209
+2026-04-16 07:49:11,456 | INFO     | Trade enregistré — total aujourd'hui: 26
+2026-04-16 07:49:11,525 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-16 07:49:11,911 | INFO     | TRADE OUVERT | EURJPY | BUY | lot=0.15 | mode=0
+2026-04-16 07:49:12,198 | INFO     | SL/TP APPLIQUES | EURJPY | SL=187.253 TP=187.703
+2026-04-16 07:49:12,199 | INFO     | Trade enregistré — total aujourd'hui: 27
+2026-04-16 07:49:12,297 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-16 07:49:12,705 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=0.13 | mode=0
+2026-04-16 07:49:12,971 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.86067 TP=1.86517
+2026-04-16 07:49:12,973 | INFO     | Trade enregistré — total aujourd'hui: 28
+2026-04-16 07:49:13,119 | INFO     | Modèle GBPJPY (re)chargé.
+2026-04-16 07:49:13,517 | INFO     | TRADE OUVERT | GBPJPY | BUY | lot=0.15 | mode=0
+2026-04-16 07:49:13,768 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=215.38 TP=215.83
+2026-04-16 07:49:13,769 | INFO     | Trade enregistré — total aujourd'hui: 29
+2026-04-16 07:50:44,624 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-16 07:50:45,077 | INFO     | TRADE OUVERT | GBPAUD | BUY | lot=0.13 | mode=0
+2026-04-16 07:50:45,374 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.88634 TP=1.89084
+2026-04-16 07:50:45,375 | INFO     | Trade enregistré — total aujourd'hui: 30
+2026-04-16 07:51:18,337 | INFO     | RiskManager initialisé | Solde: 9590.75$ | Limite perte jour: 4.0% ou 400.0$ | Drawdown max: 10.0%
+2026-04-16 07:51:18,338 | INFO     | === MOTEUR SNIPER AI v2 DÉMARRÉ ===
+2026-04-16 07:51:19,803 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 07:51:19,934 | INFO     | Modèle AUDNZD (re)chargé.
+2026-04-16 07:51:20,045 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-16 07:53:51,389 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 07:53:51,735 | INFO     | TRADE OUVERT | AUDNZD | BUY | lot=0.13 | mode=0
+2026-04-16 07:53:51,977 | INFO     | SL/TP APPLIQUES | AUDNZD | SL=1.21585 TP=1.22055
+2026-04-16 07:53:51,978 | INFO     | Trade enregistré — total aujourd'hui: 31
+2026-04-16 07:54:22,555 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-16 08:06:37,611 | INFO     | TRADE OUVERT | AUDUSD | BUY | lot=0.07 | mode=0
+2026-04-16 08:06:37,889 | INFO     | SL/TP APPLIQUES | AUDUSD | SL=0.71661 TP=0.72131
+2026-04-16 08:06:37,891 | INFO     | Trade enregistré — total aujourd'hui: 32
+2026-04-16 08:06:38,473 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=0.1 | mode=0
+2026-04-16 08:06:38,694 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.85941 TP=1.86411
+2026-04-16 08:06:38,696 | INFO     | Trade enregistré — total aujourd'hui: 33
+2026-04-16 08:06:38,799 | INFO     | Modèle NZDCAD (re)chargé.
+2026-04-16 08:07:39,216 | INFO     | Modèle AUDJPY (re)chargé.
+2026-04-16 08:07:39,357 | INFO     | Modèle EURUSD (re)chargé.
+2026-04-16 08:07:40,240 | INFO     | TRADE OUVERT | EURUSD | BUY | lot=0.07 | mode=0
+2026-04-16 08:07:41,330 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.17742 TP=1.18212
+2026-04-16 08:07:41,335 | INFO     | Trade enregistré — total aujourd'hui: 34
+2026-04-16 08:07:41,546 | INFO     | Modèle NZDUSD (re)chargé.
+2026-04-16 08:08:11,810 | INFO     | Modèle EURCAD (re)chargé.
+2026-04-16 08:08:12,532 | INFO     | TRADE OUVERT | EURCAD | BUY | lot=0.1 | mode=0
+2026-04-16 08:08:12,705 | INFO     | SL/TP APPLIQUES | EURCAD | SL=1.61649 TP=1.62119
+2026-04-16 08:08:12,706 | INFO     | Trade enregistré — total aujourd'hui: 35
+2026-04-16 08:09:14,117 | INFO     | TRADE OUVERT | NZDUSD | BUY | lot=0.07 | mode=0
+2026-04-16 08:09:14,376 | INFO     | SL/TP APPLIQUES | NZDUSD | SL=0.58889 TP=0.59359
+2026-04-16 08:09:14,378 | INFO     | Trade enregistré — total aujourd'hui: 36
+2026-04-16 08:21:25,388 | INFO     | TRADE OUVERT | NZDCAD | BUY | lot=0.1 | mode=0
+2026-04-16 08:21:25,688 | INFO     | SL/TP APPLIQUES | NZDCAD | SL=0.80835 TP=0.81305
+2026-04-16 08:21:25,691 | INFO     | Trade enregistré — total aujourd'hui: 37
+2026-04-16 08:24:27,132 | INFO     | TRADE OUVERT | AUDJPY | BUY | lot=0.12 | mode=0
+2026-04-16 08:24:27,445 | INFO     | SL/TP APPLIQUES | AUDJPY | SL=113.914 TP=114.384
+2026-04-16 08:24:27,447 | INFO     | Trade enregistré — total aujourd'hui: 38
+2026-04-16 08:25:28,083 | INFO     | TRADE OUVERT | EURCAD | BUY | lot=0.1 | mode=0
+2026-04-16 08:25:28,326 | INFO     | SL/TP APPLIQUES | EURCAD | SL=1.6154 TP=1.6201
+2026-04-16 08:25:28,328 | INFO     | Trade enregistré — total aujourd'hui: 39
+2026-04-16 08:25:28,999 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=0.1 | mode=0
+2026-04-16 08:25:29,193 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.8585 TP=1.8632
+2026-04-16 08:25:29,194 | INFO     | Trade enregistré — total aujourd'hui: 40
+2026-04-16 08:37:07,028 | INFO     | RiskManager initialisé | Solde: 9512.32$ | Limite perte jour: 4.0% ou 400.0$ | Drawdown max: 10.0%
+2026-04-16 08:37:07,030 | INFO     | === MOTEUR SNIPER AI v2 DÉMARRÉ ===
+2026-04-16 08:37:47,039 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 08:40:26,571 | INFO     | RiskManager initialisé | Solde: 9512.32$ | Limite perte jour: 4.0% ou 400.0$ | Drawdown max: 10.0%
+2026-04-16 08:40:26,572 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-16 08:40:28,077 | INFO     | Modèle AUDCAD (re)chargé.

@@ -1,0 +1,202 @@
+2026-04-16 08:55:41,887 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-16 08:55:47,879 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 09:13:22,212 | INFO     | Modèle CHFJPY (re)chargé.
+2026-04-16 09:13:22,314 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 09:13:22,567 | INFO     | TRADE OUVERT | CHFJPY | BUY | lot=0.12 | mode=0
+2026-04-16 09:13:22,742 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=202.943 TP=203.423
+2026-04-16 09:19:24,090 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-16 09:19:24,408 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=0.13 | mode=0
+2026-04-16 09:19:24,562 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99784 TP=2.00264
+2026-04-16 09:19:24,628 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-16 09:19:24,740 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-16 09:22:25,768 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-16 09:23:26,239 | INFO     | Modèle GBPJPY (re)chargé.
+2026-04-16 09:23:26,547 | INFO     | TRADE OUVERT | GBPJPY | BUY | lot=0.12 | mode=0
+2026-04-16 09:23:26,689 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=215.245 TP=215.725
+2026-04-16 09:25:27,711 | INFO     | TRADE OUVERT | CHFJPY | BUY | lot=0.12 | mode=0
+2026-04-16 09:25:27,835 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=202.834 TP=203.314
+2026-04-16 09:25:27,876 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-16 09:25:27,945 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-16 09:25:28,265 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=0.13 | mode=0
+2026-04-16 09:25:28,403 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29784 TP=2.30264
+2026-04-16 09:25:28,444 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-16 09:25:58,594 | INFO     | Modèle CADCHF (re)chargé.
+2026-04-16 09:25:58,671 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-16 09:28:08,584 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-16 09:28:09,995 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 09:28:10,072 | INFO     | Modèle CADCHF (re)chargé.
+2026-04-16 09:28:10,151 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-16 09:28:10,202 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-16 09:28:10,254 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-16 09:28:10,346 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-16 09:28:10,395 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-16 09:28:10,448 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-16 09:28:40,724 | INFO     | Modèle NZDUSD (re)chargé.
+2026-04-16 09:30:04,457 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-16 09:30:05,190 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 09:30:05,316 | INFO     | Modèle CADCHF (re)chargé.
+2026-04-16 09:30:05,349 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 09:30:05,568 | INFO     | TRADE OUVERT | CADCHF | BUY | lot=0.15 | mode=0
+2026-04-16 09:30:05,746 | INFO     | SL/TP APPLIQUES | CADCHF | SL=0.56991 TP=0.57341
+2026-04-16 09:30:05,786 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-16 09:30:05,837 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-16 09:30:05,894 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-16 09:30:05,969 | INFO     | Modèle NZDUSD (re)chargé.
+2026-04-16 09:30:08,071 | INFO     | TRADE OUVERT | NZDUSD | BUY | lot=0.19 | mode=0
+2026-04-16 09:30:08,216 | INFO     | SL/TP APPLIQUES | NZDUSD | SL=0.58802 TP=0.59152
+2026-04-16 09:30:08,262 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-16 09:30:08,324 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-16 09:30:08,407 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-16 09:31:33,149 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-16 09:31:33,797 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 09:31:33,854 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-16 09:31:33,903 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-16 09:31:33,955 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-16 09:31:34,006 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-16 09:31:34,075 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-16 09:31:34,125 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-16 09:32:04,395 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 09:32:04,650 | INFO     | TRADE OUVERT | GBPAUD | BUY | lot=0.33 | mode=0
+2026-04-16 09:32:04,788 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.88798 TP=1.89148
+2026-04-16 09:34:06,328 | INFO     | TRADE OUVERT | USDCAD | BUY | lot=0.33 | mode=0
+2026-04-16 09:34:06,467 | INFO     | SL/TP APPLIQUES | USDCAD | SL=1.37217 TP=1.37567
+2026-04-16 09:35:37,435 | INFO     | TRADE OUVERT | EURCHF | BUY | lot=0.18 | mode=0
+2026-04-16 09:35:37,564 | INFO     | SL/TP APPLIQUES | EURCHF | SL=0.92212 TP=0.92562
+2026-04-16 09:35:37,964 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.18 | mode=0
+2026-04-16 09:35:38,114 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.7824 TP=0.7859
+2026-04-16 09:36:25,941 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-16 09:36:26,640 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 09:36:26,698 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-16 09:36:26,748 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-16 09:40:28,789 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-16 09:40:28,874 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 09:40:29,120 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=0.45 | mode=0
+2026-04-16 09:40:29,252 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29722 TP=2.30062
+2026-04-16 09:44:31,710 | INFO     | TRADE OUVERT | EURAUD | BUY | lot=0.37 | mode=0
+2026-04-16 09:44:31,847 | INFO     | SL/TP APPLIQUES | EURAUD | SL=1.64231 TP=1.64571
+2026-04-16 09:45:02,106 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-16 09:45:02,455 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=0.36 | mode=0
+2026-04-16 09:45:02,587 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.85781 TP=1.86121
+2026-04-16 10:11:34,903 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-16 10:11:38,092 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-16 10:11:38,219 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-16 10:11:38,301 | INFO     | Modèle CHFJPY (re)chargé.
+2026-04-16 10:11:38,378 | INFO     | Modèle DJI30 (re)chargé.
+2026-04-16 10:11:38,454 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 10:11:38,580 | DEBUG    | DJI30 | Tentative mode=0 echec code=10021
+2026-04-16 10:11:38,701 | DEBUG    | DJI30 | Tentative mode=1 echec code=10021
+2026-04-16 10:11:38,701 | DEBUG    | DJI30 | Tentative mode=2 echec code=10030
+2026-04-16 10:11:38,701 | ERROR    | Echec Final DJI30 | lot=2.12 sl=48493.6 tp=48497.0 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:11:38,701 | WARNING  | Trade annulé pour DJI30 suite aux rejets successifs. Le système continue.
+2026-04-16 10:11:38,732 | INFO     | Modèle ETHUSD (re)chargé.
+2026-04-16 10:11:39,979 | INFO     | TRADE OUVERT | ETHUSD | BUY | lot=1.0 | mode=0
+2026-04-16 10:11:40,121 | INFO     | SL/TP APPLIQUES | ETHUSD | SL=2331.46 TP=2334.86
+2026-04-16 10:11:40,218 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-16 10:11:40,348 | INFO     | Modèle GBPJPY (re)chargé.
+2026-04-16 10:11:40,420 | INFO     | Modèle GBPUSD (re)chargé.
+2026-04-16 10:11:40,506 | INFO     | Modèle STX50 (re)chargé.
+2026-04-16 10:11:40,971 | INFO     | Modèle UKOIL (re)chargé.
+2026-04-16 10:11:41,339 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-16 10:11:41,428 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-16 10:11:41,506 | INFO     | Modèle USOIL (re)chargé.
+2026-04-16 10:12:11,934 | ERROR    | DJI30 | Erreur (1/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:12:12,526 | DEBUG    | USOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:12:12,647 | DEBUG    | USOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:12:12,647 | DEBUG    | USOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:12:12,648 | ERROR    | Echec Final USOIL | lot=1.0 sl=92.546 tp=92.886 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:12:12,648 | WARNING  | Trade annulé pour USOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:12:42,850 | ERROR    | DJI30 | Erreur (2/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:12:44,116 | INFO     | TRADE OUVERT | ETHUSD | BUY | lot=1.0 | mode=0
+2026-04-16 10:12:44,243 | INFO     | SL/TP APPLIQUES | ETHUSD | SL=2329.61 TP=2333.01
+2026-04-16 10:12:44,790 | DEBUG    | USOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:12:44,915 | DEBUG    | USOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:12:44,916 | DEBUG    | USOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:12:44,916 | ERROR    | Echec Final USOIL | lot=1.0 sl=92.556 tp=92.896 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:12:44,917 | WARNING  | Trade annulé pour USOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:13:15,240 | ERROR    | DJI30 | Erreur (3/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:13:15,889 | INFO     | TRADE OUVERT | USDJPY | BUY | lot=0.16 | mode=0
+2026-04-16 10:13:16,015 | INFO     | SL/TP APPLIQUES | USDJPY | SL=158.941 TP=159.281
+2026-04-16 10:13:16,196 | DEBUG    | USOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:13:16,318 | DEBUG    | USOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:13:16,319 | DEBUG    | USOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:13:16,319 | ERROR    | Echec Final USOIL | lot=1.0 sl=92.551 tp=92.891 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:13:16,319 | WARNING  | Trade annulé pour USOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:13:46,683 | ERROR    | DJI30 | Erreur (4/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:13:47,398 | DEBUG    | USOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:13:47,518 | DEBUG    | USOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:13:47,518 | DEBUG    | USOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:13:47,519 | ERROR    | Echec Final USOIL | lot=1.0 sl=92.525 tp=92.865 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:13:47,519 | WARNING  | Trade annulé pour USOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:14:17,960 | ERROR    | DJI30 | Erreur (5/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:14:18,667 | DEBUG    | UKOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:14:18,787 | DEBUG    | UKOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:14:18,787 | DEBUG    | UKOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:14:18,788 | ERROR    | Echec Final UKOIL | lot=1.0 sl=97.657 tp=97.997 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:14:18,789 | WARNING  | Trade annulé pour UKOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:14:49,348 | ERROR    | DJI30 | Erreur (6/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:14:49,791 | DEBUG    | UKOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:14:49,914 | DEBUG    | UKOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:14:49,914 | DEBUG    | UKOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:14:49,914 | ERROR    | Echec Final UKOIL | lot=1.0 sl=97.637 tp=97.977 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:14:49,916 | WARNING  | Trade annulé pour UKOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:15:20,434 | INFO     | TRADE OUVERT | AUDCAD | BUY | lot=0.14 | mode=0
+2026-04-16 10:15:20,564 | INFO     | SL/TP APPLIQUES | AUDCAD | SL=0.98371 TP=0.98711
+2026-04-16 10:15:20,908 | INFO     | TRADE OUVERT | CHFJPY | BUY | lot=0.16 | mode=0
+2026-04-16 10:15:21,040 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=202.843 TP=203.183
+2026-04-16 10:15:21,113 | ERROR    | DJI30 | Erreur (7/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:15:21,433 | INFO     | TRADE OUVERT | GBPAUD | BUY | lot=0.14 | mode=0
+2026-04-16 10:15:21,583 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.88774 TP=1.89114
+2026-04-16 10:15:21,904 | INFO     | TRADE OUVERT | GBPJPY | BUY | lot=0.16 | mode=0
+2026-04-16 10:15:22,058 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=215.223 TP=215.563
+2026-04-16 10:15:22,354 | INFO     | TRADE OUVERT | GBPUSD | BUY | lot=0.1 | mode=0
+2026-04-16 10:15:22,497 | INFO     | SL/TP APPLIQUES | GBPUSD | SL=1.353 TP=1.3564
+2026-04-16 10:15:22,879 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.08 | mode=0
+2026-04-16 10:15:23,002 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.78286 TP=0.78626
+2026-04-16 10:15:53,155 | ERROR    | DJI30 | Erreur (8/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:15:54,365 | INFO     | TRADE OUVERT | ETHUSD | BUY | lot=1.0 | mode=0
+2026-04-16 10:15:54,515 | INFO     | SL/TP APPLIQUES | ETHUSD | SL=2329.29 TP=2332.69
+2026-04-16 10:15:54,796 | DEBUG    | UKOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:15:54,918 | DEBUG    | UKOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:15:54,918 | DEBUG    | UKOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:15:54,918 | ERROR    | Echec Final UKOIL | lot=1.0 sl=97.647 tp=97.987 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:15:54,919 | WARNING  | Trade annulé pour UKOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:16:25,121 | ERROR    | DJI30 | Erreur (9/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:16:25,363 | DEBUG    | UKOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:16:25,485 | DEBUG    | UKOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:16:25,485 | DEBUG    | UKOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:16:25,485 | ERROR    | Echec Final UKOIL | lot=1.0 sl=97.596 tp=97.936 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:16:25,486 | WARNING  | Trade annulé pour UKOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:16:25,672 | DEBUG    | USOIL | Tentative mode=0 echec code=10019
+2026-04-16 10:16:25,794 | DEBUG    | USOIL | Tentative mode=1 echec code=10019
+2026-04-16 10:16:25,794 | DEBUG    | USOIL | Tentative mode=2 echec code=10030
+2026-04-16 10:16:25,795 | ERROR    | Echec Final USOIL | lot=1.0 sl=92.427 tp=92.767 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:16:25,795 | WARNING  | Trade annulé pour USOIL suite aux rejets successifs. Le système continue.
+2026-04-16 10:16:55,925 | ERROR    | DJI30 | Erreur (10/10) : Info/tick indisponible pour DJI30
+2026-04-16 10:17:27,359 | INFO     | TRADE OUVERT | ETHUSD | BUY | lot=1.0 | mode=0
+2026-04-16 10:17:27,491 | INFO     | SL/TP APPLIQUES | ETHUSD | SL=2330.23 TP=2333.63
+2026-04-16 10:17:57,739 | ERROR    | ETHUSD | Erreur (1/10) : Info/tick indisponible pour ETHUSD
+2026-04-16 10:18:10,954 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-16 10:18:12,959 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-16 10:18:13,056 | INFO     | Modèle DJI30 (re)chargé.
+2026-04-16 10:18:13,117 | INFO     | LEVIER COMPTE : 1:100
+2026-04-16 10:18:13,237 | DEBUG    | DJI30 | Tentative mode=0 echec code=10019
+2026-04-16 10:18:13,358 | DEBUG    | DJI30 | Tentative mode=1 echec code=10019
+2026-04-16 10:18:13,358 | DEBUG    | DJI30 | Tentative mode=2 echec code=10030
+2026-04-16 10:18:13,358 | ERROR    | Echec Final DJI30 | lot=2.12 sl=-0.9 tp=2.5 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:18:13,359 | WARNING  | Trade annulé pour DJI30 suite aux rejets successifs. Le système continue.
+2026-04-16 10:18:13,412 | INFO     | Modèle ETHUSD (re)chargé.
+2026-04-16 10:18:14,632 | INFO     | TRADE OUVERT | ETHUSD | BUY | lot=1.0 | mode=0
+2026-04-16 10:18:14,633 | WARNING  | Echec SL/TP pour ETHUSD : 10016
+2026-04-16 10:18:14,677 | INFO     | Modèle STX50 (re)chargé.
+2026-04-16 10:18:14,803 | INFO     | Modèle UKOIL (re)chargé.
+2026-04-16 10:18:14,951 | INFO     | Modèle USOIL (re)chargé.
+2026-04-16 10:18:45,332 | DEBUG    | DJI30 | Tentative mode=0 echec code=10019
+2026-04-16 10:18:45,456 | DEBUG    | DJI30 | Tentative mode=1 echec code=10019
+2026-04-16 10:18:45,457 | DEBUG    | DJI30 | Tentative mode=2 echec code=10030
+2026-04-16 10:18:45,459 | ERROR    | Echec Final DJI30 | lot=2.12 sl=48505.6 tp=48509.0 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:18:45,460 | WARNING  | Trade annulé pour DJI30 suite aux rejets successifs. Le système continue.
+2026-04-16 10:19:15,874 | DEBUG    | DJI30 | Tentative mode=0 echec code=10021
+2026-04-16 10:19:15,996 | DEBUG    | DJI30 | Tentative mode=1 echec code=10021
+2026-04-16 10:19:15,997 | DEBUG    | DJI30 | Tentative mode=2 echec code=10030
+2026-04-16 10:19:15,998 | ERROR    | Echec Final DJI30 | lot=2.12 sl=48506.6 tp=48510.0 | Marge Requise Estimee: 0.0 | code=10030
+2026-04-16 10:19:15,999 | WARNING  | Trade annulé pour DJI30 suite aux rejets successifs. Le système continue.
