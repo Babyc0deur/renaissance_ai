@@ -8410,3 +8410,62 @@ ValueError: Cannot set a DataFrame with multiple columns to the single column cu
 2026-04-15 15:58:13,642 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
 2026-04-15 15:59:13,643 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
 2026-04-15 16:00:13,645 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:01:13,646 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:02:13,647 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:02:19,060 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-15 16:02:19,339 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=3.48 | mode=0
+2026-04-15 16:02:19,504 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99642 TP=1.99862
+2026-04-15 16:02:19,505 | INFO     | Trade enregistré — total aujourd'hui: 116
+2026-04-15 16:03:13,649 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:03:23,380 | INFO     | RiskManager initialisé | Solde: 102860.8$ | Limite perte jour: 1.0% ou 1000.0$ | Drawdown max: 10.0%
+2026-04-15 16:03:23,380 | INFO     | === MOTEUR SNIPER AI v2 DÉMARRÉ ===
+2026-04-15 16:04:13,650 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:05:01,745 | INFO     | RiskManager initialisé | Solde: 102860.8$ | Limite perte jour: 1.0% ou 1000.0$ | Drawdown max: 10.0%
+2026-04-15 16:05:01,745 | INFO     | === MOTEUR SNIPER AI v2 DÉMARRÉ ===
+2026-04-15 16:05:03,359 | INFO     | Modèle AUDCHF (re)chargé.
+2026-04-15 16:05:03,524 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-15 16:05:13,651 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:06:13,653 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:07:13,655 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:08:05,845 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-15 16:08:12,873 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-15 16:08:13,658 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:09:13,660 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:09:24,977 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=3.47 | mode=0
+2026-04-15 16:09:25,150 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99589 TP=1.99809
+2026-04-15 16:09:25,152 | INFO     | Trade enregistré — total aujourd'hui: 117
+2026-04-15 16:10:13,662 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:11:13,663 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:12:13,665 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:12:27,172 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-15 16:12:27,500 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=3.47 | mode=0
+2026-04-15 16:12:27,674 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29547 TP=2.29767
+2026-04-15 16:12:27,677 | INFO     | Trade enregistré — total aujourd'hui: 118
+2026-04-15 16:13:13,667 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:13:59,054 | INFO     | Modèle AUDNZD (re)chargé.
+2026-04-15 16:13:59,607 | INFO     | TRADE OUVERT | AUDNZD | BUY | lot=3.46 | mode=0
+2026-04-15 16:13:59,835 | INFO     | SL/TP APPLIQUES | AUDNZD | SL=1.21134 TP=1.21354
+2026-04-15 16:13:59,837 | INFO     | Trade enregistré — total aujourd'hui: 119
+2026-04-15 16:14:13,669 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:15:13,671 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:15:31,206 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-15 16:15:31,577 | INFO     | TRADE OUVERT | GBPAUD | BUY | lot=2.85 | mode=0
+2026-04-15 16:15:31,711 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.8937 TP=1.8959
+2026-04-15 16:15:31,714 | INFO     | Trade enregistré — total aujourd'hui: 120
+2026-04-15 16:15:41,723 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-15 16:15:41,919 | INFO     | LEVIER COMPTE : 1:100
+2026-04-15 16:15:42,229 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=3.46 | mode=0
+2026-04-15 16:15:42,434 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29504 TP=2.29724
+2026-04-15 16:15:42,437 | INFO     | Trade enregistré — total aujourd'hui: 117
+2026-04-15 16:16:13,673 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:16:43,120 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-15 16:16:43,491 | INFO     | TRADE OUVERT | EURAUD | BUY | lot=2.85 | mode=0
+2026-04-15 16:16:43,646 | INFO     | SL/TP APPLIQUES | EURAUD | SL=1.6465 TP=1.6487
+2026-04-15 16:16:43,648 | INFO     | Trade enregistré — total aujourd'hui: 118
+2026-04-15 16:17:13,675 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:18:13,677 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:19:13,679 | WARNING  | Trading suspendu : Max trades/jour atteint (100)
+2026-04-15 16:20:03,896 | INFO     | TRADE OUVERT | AUDCHF | BUY | lot=1.59 | mode=0
+2026-04-15 16:20:04,055 | INFO     | SL/TP APPLIQUES | AUDCHF | SL=0.55951 TP=0.56171
+2026-04-15 16:20:04,056 | INFO     | Trade enregistré — total aujourd'hui: 121
+2026-04-15 16:20:13,681 | WARNING  | Trading suspendu : Max trades/jour atteint (100)

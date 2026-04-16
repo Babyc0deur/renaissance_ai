@@ -201,50 +201,50 @@ while True:
 
     configs = [f for f in os.listdir(MODEL_DIR) if f.startswith("config_")]
 
-    with console.status("[bold green]⚡ SNIPER AI: BALAYAGE DES MARCHÉS...[/bold green]", spinner="matrix"):
+    with console.status("[bold green]⚡ SNIPER AI: BALAYAGE DES MARCHÉS...[/bold green]", spinner="bouncingBar"):
         for f in configs:
-        symbol = f.replace("config_", "").replace(".pkl", "")
+            symbol = f.replace("config_", "").replace(".pkl", "")
 
-        if ERROR_COUNTS.get(symbol, 0) >= MAX_SYMBOL_ERRORS:
-            continue
-
-        try:
-            if mt5.positions_get(symbol=symbol):
+            if ERROR_COUNTS.get(symbol, 0) >= MAX_SYMBOL_ERRORS:
                 continue
 
-            # Recharger si fichier modifié
-            model_path    = os.path.join(MODEL_DIR, f"sniper_{symbol}.model")
-            current_mtime = os.path.getmtime(model_path)
-            if symbol not in CACHE or CACHE[symbol]['mtime'] != current_mtime:
-                c = joblib.load(os.path.join(MODEL_DIR, f))
-                CACHE[symbol] = {
-                    'm':     joblib.load(model_path),
-                    's':     joblib.load(os.path.join(MODEL_DIR, f"scaler_{symbol}.pkl")),
-                    'tf':    c['tf'], 'feats': c['features'],
-                    'mtime': current_mtime,
-                }
-                logger.info(f"Modèle {symbol} (re)chargé.")
+            try:
+                if mt5.positions_get(symbol=symbol):
+                    continue
 
-            data  = CACHE[symbol]
-            rates = mt5.copy_rates_from_pos(symbol, data['tf'], 0, 100)
-            if rates is None or len(rates) < 50:
-                continue
+                # Recharger si fichier modifié
+                model_path    = os.path.join(MODEL_DIR, f"sniper_{symbol}.model")
+                current_mtime = os.path.getmtime(model_path)
+                if symbol not in CACHE or CACHE[symbol]['mtime'] != current_mtime:
+                    c = joblib.load(os.path.join(MODEL_DIR, f))
+                    CACHE[symbol] = {
+                        'm':     joblib.load(model_path),
+                        's':     joblib.load(os.path.join(MODEL_DIR, f"scaler_{symbol}.pkl")),
+                        'tf':    c['tf'], 'feats': c['features'],
+                        'mtime': current_mtime,
+                    }
+                    logger.info(f"Modèle {symbol} (re)chargé.")
 
-            df_feat  = calculate_indicators_corrected(pd.DataFrame(rates))
-            X        = df_feat[data['feats']].iloc[-1:]
-            X_scaled = data['s'].transform(X)
+                data  = CACHE[symbol]
+                rates = mt5.copy_rates_from_pos(symbol, data['tf'], 0, 100)
+                if rates is None or len(rates) < 50:
+                    continue
 
-            if data['m'].predict(X_scaled)[0] == 1:
-                can, why = risk.can_trade(symbol)
-                if can:
-                    open_trade(symbol, mt5.ORDER_TYPE_BUY)
-                else:
-                    logger.debug(f"{symbol} signal ignoré : {why}")
+                df_feat  = calculate_indicators_corrected(pd.DataFrame(rates))
+                X        = df_feat[data['feats']].iloc[-1:]
+                X_scaled = data['s'].transform(X)
 
-            ERROR_COUNTS[symbol] = 0
+                if data['m'].predict(X_scaled)[0] == 1:
+                    can, why = risk.can_trade(symbol)
+                    if can:
+                        open_trade(symbol, mt5.ORDER_TYPE_BUY)
+                    else:
+                        logger.debug(f"{symbol} signal ignoré : {why}")
 
-        except Exception as e:
-            ERROR_COUNTS[symbol] = ERROR_COUNTS.get(symbol, 0) + 1
-            logger.error(f"{symbol} | Erreur ({ERROR_COUNTS[symbol]}/{MAX_SYMBOL_ERRORS}) : {e}")
+                ERROR_COUNTS[symbol] = 0
+
+            except Exception as e:
+                ERROR_COUNTS[symbol] = ERROR_COUNTS.get(symbol, 0) + 1
+                logger.error(f"{symbol} | Erreur ({ERROR_COUNTS[symbol]}/{MAX_SYMBOL_ERRORS}) : {e}")
 
     time.sleep(30)
