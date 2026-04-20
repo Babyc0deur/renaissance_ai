@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-04-20T17:55:23.540204",
+  "generated_at": "2026-04-20T17:55:55.324376",
   "period_analyzed": "Aujourd'hui",
-  "total_trades": 193,
+  "total_trades": 194,
   "global_metrics": {
-    "win_rate": 35.75,
-    "profit_factor": 0.76,
-    "net_pnl": -1780.42,
+    "win_rate": 35.57,
+    "profit_factor": 0.75,
+    "net_pnl": -1886.76,
     "avg_win": 82.17,
-    "avg_loss": -60.08,
-    "ratio_gp": 1.37
+    "avg_loss": -60.45,
+    "ratio_gp": 1.36
   },
   "symbols_to_keep": [
     "GBPCAD",
@@ -37,10 +37,10 @@
     "EURJPY",
     "EURCHF",
     "CADJPY",
-    "USDCHF",
     "USDJPY",
     "XAUUSD",
     "EURAUD",
+    "USDCHF",
     "USDCAD"
   ],
   "allowed_sessions": [],
@@ -70,9 +70,9 @@
       "pnl": -1050.2
     },
     "New York": {
-      "trades": 145,
-      "win_rate": 40.0,
-      "pnl": -730.22
+      "trades": 146,
+      "win_rate": 39.7,
+      "pnl": -836.56
     },
     "Other": {
       "trades": 0,
@@ -201,11 +201,6 @@
       "pnl": -261.95,
       "trades": 5
     },
-    "USDCHF": {
-      "wr": 16.7,
-      "pnl": -332.78,
-      "trades": 6
-    },
     "USDJPY": {
       "wr": 33.3,
       "pnl": -346.59,
@@ -220,6 +215,11 @@
       "wr": 16.7,
       "pnl": -416.21,
       "trades": 6
+    },
+    "USDCHF": {
+      "wr": 14.3,
+      "pnl": -439.12,
+      "trades": 7
     },
     "USDCAD": {
       "wr": 0.0,
