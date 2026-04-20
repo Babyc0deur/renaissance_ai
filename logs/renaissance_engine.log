@@ -6576,3 +6576,610 @@
 2026-04-20 11:40:40,755 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=214.735 TP=215.05
 2026-04-20 11:41:11,069 | INFO     | [GBPAUD] Sell 50% TP atteint, partial 50% pris et BE.
 2026-04-20 11:41:11,213 | INFO     | [GBPNZD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 11:44:45,389 | INFO     | [CADJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 11:45:15,831 | INFO     | [GBPUSD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 11:45:46,274 | INFO     | [GBPCAD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 11:45:46,282 | INFO     | [USDJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 11:46:16,749 | INFO     | [EURJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 11:46:16,918 | INFO     | [GBPJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 11:46:17,091 | INFO     | [CADJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 11:46:47,250 | INFO     | [EURNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 11:49:18,227 | INFO     | [GBPJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 11:49:48,980 | INFO     | [XAUUSD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 11:49:48,991 | INFO     | [GBPNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 11:50:19,156 | INFO     | [GBPUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 11:53:26,805 | INFO     | [EURAUD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 11:53:26,808 | INFO     | [USDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 11:54:26,880 | INFO     | [EURGBP] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 11:54:26,882 | INFO     | [GBPCHF] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 11:54:26,889 | INFO     | [EURJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 11:55:27,034 | INFO     | [EURUSD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 11:55:27,036 | INFO     | [EURAUD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:01:27,647 | INFO     | Modèle CADJPY (re)chargé.
+2026-04-20 12:01:27,830 | INFO     | TRADE OUVERT | CADJPY | BUY | lot=1.86 | mode=0
+2026-04-20 12:01:27,961 | INFO     | SL/TP APPLIQUES | CADJPY | SL=115.943 TP=116.258
+2026-04-20 12:01:58,047 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-20 12:01:58,243 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=2.0 | mode=0
+2026-04-20 12:01:58,427 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99933 TP=2.00248
+2026-04-20 12:02:59,054 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-20 12:02:59,055 | INFO     | [CHFJPY] Sell 50% TP atteint, partial 50% pris et BE.
+2026-04-20 12:02:59,251 | INFO     | [GBPAUD] Sell 50% TP atteint, partial 50% pris et BE.
+2026-04-20 12:03:01,131 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-20 12:03:01,175 | INFO     | LEVIER COMPTE : 1:100
+2026-04-20 12:03:01,307 | INFO     | TRADE OUVERT | EURAUD | BUY | lot=1.64 | mode=0
+2026-04-20 12:03:01,431 | INFO     | SL/TP APPLIQUES | EURAUD | SL=1.64214 TP=1.64529
+2026-04-20 12:03:01,499 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-20 12:03:01,764 | INFO     | TRADE OUVERT | EURJPY | BUY | lot=1.87 | mode=0
+2026-04-20 12:03:01,908 | INFO     | SL/TP APPLIQUES | EURJPY | SL=186.793 TP=187.108
+2026-04-20 12:03:01,972 | INFO     | Modèle EURUSD (re)chargé.
+2026-04-20 12:03:02,179 | INFO     | TRADE OUVERT | EURUSD | BUY | lot=1.17 | mode=0
+2026-04-20 12:03:02,307 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.17558 TP=1.17873
+2026-04-20 12:03:02,398 | INFO     | Modèle GBPJPY (re)chargé.
+2026-04-20 12:03:02,649 | INFO     | TRADE OUVERT | GBPJPY | BUY | lot=1.87 | mode=0
+2026-04-20 12:03:02,764 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=214.61 TP=214.925
+2026-04-20 12:03:02,842 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-20 12:03:03,124 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=2.0 | mode=0
+2026-04-20 12:03:03,243 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29706 TP=2.30021
+2026-04-20 12:03:03,316 | INFO     | Modèle GBPUSD (re)chargé.
+2026-04-20 12:03:03,485 | INFO     | TRADE OUVERT | GBPUSD | BUY | lot=1.17 | mode=0
+2026-04-20 12:03:03,612 | INFO     | SL/TP APPLIQUES | GBPUSD | SL=1.35068 TP=1.35383
+2026-04-20 12:03:03,676 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-20 12:03:03,873 | INFO     | TRADE OUVERT | USDJPY | SELL | lot=1.87 | mode=0
+2026-04-20 12:03:04,033 | INFO     | SL/TP APPLIQUES | USDJPY | SL=158.94 TP=158.625
+2026-04-20 12:05:34,180 | INFO     | [USDCAD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 12:09:34,529 | INFO     | [EURUSD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 12:09:34,530 | INFO     | [GBPUSD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 12:09:34,530 | INFO     | [USDJPY] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 12:11:04,622 | INFO     | [USDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:13:04,773 | INFO     | [EURUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:13:04,774 | INFO     | [GBPUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:13:04,775 | INFO     | [USDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:26:06,133 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-20 12:26:06,445 | INFO     | TRADE OUVERT | USDCAD | SELL | lot=1.6 | mode=0
+2026-04-20 12:26:06,615 | INFO     | SL/TP APPLIQUES | USDCAD | SL=1.37028 TP=1.36713
+2026-04-20 12:28:06,984 | INFO     | TRADE OUVERT | EURUSD | SELL | lot=1.17 | mode=0
+2026-04-20 12:28:07,105 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.17677 TP=1.17362
+2026-04-20 12:28:07,336 | INFO     | TRADE OUVERT | GBPUSD | BUY | lot=1.17 | mode=0
+2026-04-20 12:28:07,466 | INFO     | SL/TP APPLIQUES | GBPUSD | SL=1.34996 TP=1.35311
+2026-04-20 12:28:07,742 | INFO     | TRADE OUVERT | USDJPY | SELL | lot=1.86 | mode=0
+2026-04-20 12:28:07,863 | INFO     | SL/TP APPLIQUES | USDJPY | SL=159.02 TP=158.705
+2026-04-20 12:30:08,093 | INFO     | [USDCAD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 12:30:38,120 | INFO     | [CADJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 12:30:38,263 | INFO     | [GBPJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 12:31:08,308 | INFO     | [AUDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,309 | INFO     | [AUDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,310 | INFO     | [AUDNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,311 | INFO     | [CHFJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,312 | INFO     | [EURAUD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,313 | INFO     | [EURCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,314 | INFO     | [EURCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,316 | INFO     | [EURNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,317 | INFO     | [GBPAUD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,318 | INFO     | [GBPCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,319 | INFO     | [GBPNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,320 | INFO     | [NZDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,321 | INFO     | [NZDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,322 | INFO     | [NZDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,323 | INFO     | [USDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:08,324 | INFO     | [USDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 12:31:24,176 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-20 12:31:24,177 | INFO     | Thread de contrôle manuel activé.
+2026-04-20 12:31:25,246 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-20 12:31:25,397 | INFO     | Modèle AUDCHF (re)chargé.
+2026-04-20 12:31:25,474 | INFO     | LEVIER COMPTE : 1:100
+2026-04-20 12:31:25,685 | INFO     | TRADE OUVERT | AUDCHF | SELL | lot=0.92 | mode=0
+2026-04-20 12:31:25,812 | INFO     | SL/TP APPLIQUES | AUDCHF | SL=0.56022 TP=0.55707
+2026-04-20 12:31:25,889 | INFO     | Modèle AUDJPY (re)chargé.
+2026-04-20 12:31:26,119 | INFO     | TRADE OUVERT | AUDJPY | SELL | lot=1.87 | mode=0
+2026-04-20 12:31:26,245 | INFO     | SL/TP APPLIQUES | AUDJPY | SL=113.814 TP=113.499
+2026-04-20 12:31:26,319 | INFO     | Modèle AUDNZD (re)chargé.
+2026-04-20 12:31:26,541 | INFO     | TRADE OUVERT | AUDNZD | BUY | lot=2.0 | mode=0
+2026-04-20 12:31:26,663 | INFO     | SL/TP APPLIQUES | AUDNZD | SL=1.21682 TP=1.21997
+2026-04-20 12:31:26,736 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-20 12:31:27,052 | INFO     | TRADE OUVERT | AUDUSD | BUY | lot=1.17 | mode=0
+2026-04-20 12:31:27,190 | INFO     | SL/TP APPLIQUES | AUDUSD | SL=0.71478 TP=0.71793
+2026-04-20 12:31:27,310 | INFO     | Modèle CADCHF (re)chargé.
+2026-04-20 12:31:27,520 | INFO     | TRADE OUVERT | CADCHF | SELL | lot=0.92 | mode=0
+2026-04-20 12:31:27,684 | INFO     | SL/TP APPLIQUES | CADCHF | SL=0.5715 TP=0.56835
+2026-04-20 12:31:27,801 | INFO     | Modèle CADJPY (re)chargé.
+2026-04-20 12:31:28,033 | INFO     | TRADE OUVERT | CADJPY | BUY | lot=1.87 | mode=0
+2026-04-20 12:31:28,197 | INFO     | SL/TP APPLIQUES | CADJPY | SL=115.938 TP=116.253
+2026-04-20 12:31:28,290 | INFO     | Modèle CHFJPY (re)chargé.
+2026-04-20 12:31:28,528 | INFO     | TRADE OUVERT | CHFJPY | BUY | lot=1.87 | mode=0
+2026-04-20 12:31:28,667 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=203.23 TP=203.545
+2026-04-20 12:31:28,741 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-20 12:31:28,914 | INFO     | TRADE OUVERT | EURAUD | BUY | lot=1.64 | mode=0
+2026-04-20 12:31:29,052 | INFO     | SL/TP APPLIQUES | EURAUD | SL=1.64225 TP=1.6454
+2026-04-20 12:31:29,175 | INFO     | Modèle EURCAD (re)chargé.
+2026-04-20 12:31:29,536 | INFO     | TRADE OUVERT | EURCAD | BUY | lot=1.61 | mode=0
+2026-04-20 12:31:29,744 | INFO     | SL/TP APPLIQUES | EURCAD | SL=1.60974 TP=1.61289
+2026-04-20 12:31:29,813 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-20 12:31:30,023 | INFO     | TRADE OUVERT | EURCHF | BUY | lot=0.92 | mode=0
+2026-04-20 12:31:30,161 | INFO     | SL/TP APPLIQUES | EURCHF | SL=0.91821 TP=0.92136
+2026-04-20 12:31:30,223 | INFO     | Modèle EURGBP (re)chargé.
+2026-04-20 12:31:30,408 | INFO     | TRADE OUVERT | EURGBP | BUY | lot=0.87 | mode=0
+2026-04-20 12:31:30,543 | INFO     | SL/TP APPLIQUES | EURGBP | SL=0.86965 TP=0.8728
+2026-04-20 12:31:30,627 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-20 12:31:30,914 | INFO     | TRADE OUVERT | EURJPY | BUY | lot=1.87 | mode=0
+2026-04-20 12:31:31,064 | INFO     | SL/TP APPLIQUES | EURJPY | SL=186.782 TP=187.097
+2026-04-20 12:31:31,139 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-20 12:31:31,408 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=2.0 | mode=0
+2026-04-20 12:31:31,539 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99997 TP=2.00312
+2026-04-20 12:31:31,602 | INFO     | Modèle EURUSD (re)chargé.
+2026-04-20 12:31:31,796 | INFO     | TRADE OUVERT | EURUSD | BUY | lot=1.17 | mode=0
+2026-04-20 12:31:31,911 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.1751 TP=1.17825
+2026-04-20 12:31:32,024 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-20 12:31:32,270 | INFO     | TRADE OUVERT | GBPAUD | BUY | lot=1.64 | mode=0
+2026-04-20 12:31:32,399 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.88665 TP=1.8898
+2026-04-20 12:31:32,469 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-20 12:31:32,624 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=1.61 | mode=0
+2026-04-20 12:31:32,770 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.84926 TP=1.85241
+2026-04-20 12:31:32,821 | INFO     | Modèle GBPCHF (re)chargé.
+2026-04-20 12:31:33,103 | INFO     | TRADE OUVERT | GBPCHF | SELL | lot=0.92 | mode=0
+2026-04-20 12:31:33,245 | INFO     | SL/TP APPLIQUES | GBPCHF | SL=1.05661 TP=1.05346
+2026-04-20 12:31:33,423 | INFO     | Modèle GBPJPY (re)chargé.
+2026-04-20 12:31:33,694 | INFO     | TRADE OUVERT | GBPJPY | BUY | lot=1.87 | mode=0
+2026-04-20 12:31:33,839 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=214.587 TP=214.902
+2026-04-20 12:31:34,033 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-20 12:31:34,234 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=2.0 | mode=0
+2026-04-20 12:31:34,371 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29753 TP=2.30068
+2026-04-20 12:31:34,464 | INFO     | Modèle GBPUSD (re)chargé.
+2026-04-20 12:31:34,715 | INFO     | TRADE OUVERT | GBPUSD | BUY | lot=1.17 | mode=0
+2026-04-20 12:31:35,022 | INFO     | SL/TP APPLIQUES | GBPUSD | SL=1.34995 TP=1.3531
+2026-04-20 12:31:35,074 | INFO     | Modèle NZDCAD (re)chargé.
+2026-04-20 12:31:35,271 | INFO     | TRADE OUVERT | NZDCAD | SELL | lot=1.61 | mode=0
+2026-04-20 12:31:35,403 | INFO     | SL/TP APPLIQUES | NZDCAD | SL=0.80584 TP=0.80269
+2026-04-20 12:31:35,455 | INFO     | Modèle NZDCHF (re)chargé.
+2026-04-20 12:31:35,638 | INFO     | TRADE OUVERT | NZDCHF | SELL | lot=0.92 | mode=0
+2026-04-20 12:31:35,830 | INFO     | SL/TP APPLIQUES | NZDCHF | SL=0.46019 TP=0.45704
+2026-04-20 12:31:35,897 | INFO     | Modèle NZDJPY (re)chargé.
+2026-04-20 12:31:36,210 | INFO     | TRADE OUVERT | NZDJPY | BUY | lot=1.87 | mode=0
+2026-04-20 12:31:36,332 | INFO     | SL/TP APPLIQUES | NZDJPY | SL=93.315 TP=93.63
+2026-04-20 12:31:36,395 | INFO     | Modèle NZDUSD (re)chargé.
+2026-04-20 12:31:36,592 | INFO     | TRADE OUVERT | NZDUSD | BUY | lot=1.17 | mode=0
+2026-04-20 12:31:36,715 | INFO     | SL/TP APPLIQUES | NZDUSD | SL=0.58685 TP=0.59
+2026-04-20 12:31:36,775 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-20 12:31:36,973 | INFO     | TRADE OUVERT | USDCAD | BUY | lot=1.61 | mode=0
+2026-04-20 12:31:37,089 | INFO     | SL/TP APPLIQUES | USDCAD | SL=1.36877 TP=1.37192
+2026-04-20 12:31:37,158 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-20 12:31:37,394 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.92 | mode=0
+2026-04-20 12:31:37,525 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.78062 TP=0.78377
+2026-04-20 12:31:37,603 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-20 12:31:37,786 | INFO     | TRADE OUVERT | USDJPY | BUY | lot=1.87 | mode=0
+2026-04-20 12:31:37,918 | INFO     | SL/TP APPLIQUES | USDJPY | SL=158.828 TP=159.143
+2026-04-20 12:32:06,417 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-20 12:32:06,417 | INFO     | Thread de contrôle manuel activé.
+2026-04-20 12:32:07,241 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-20 12:32:07,305 | INFO     | LEVIER COMPTE : 1:100
+2026-04-20 12:32:07,430 | INFO     | TRADE OUVERT | AUDCAD | BUY | lot=1.61 | mode=0
+2026-04-20 12:32:07,554 | INFO     | SL/TP APPLIQUES | AUDCAD | SL=0.97925 TP=0.9824
+2026-04-20 12:39:13,491 | WARNING  | Trading suspendu : Perte journaliere 100.00% >= limite 10.0%
+2026-04-20 12:39:13,492 | CRITICAL | Moteur arrêté par kill-switch.
+2026-04-20 12:56:03,016 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-20 12:56:03,017 | INFO     | Thread de contrôle manuel activé.
+2026-04-20 12:56:03,143 | INFO     | [CHFJPY] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 12:56:05,565 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-20 12:56:05,610 | INFO     | LEVIER COMPTE : 1:100
+2026-04-20 12:56:05,764 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.92 | mode=0
+2026-04-20 12:56:05,926 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.78007 TP=0.78322
+2026-04-20 12:56:36,000 | INFO     | [EURCHF] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 12:59:36,219 | INFO     | [USDCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:02:06,596 | INFO     | [GBPAUD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:02:06,888 | INFO     | [GBPJPY] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:02:07,173 | INFO     | [GBPNZD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:09:07,557 | INFO     | [CADJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:09:08,141 | INFO     | [GBPCAD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:09:08,148 | INFO     | [USDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:10:08,214 | INFO     | [GBPJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:12:08,483 | INFO     | [EURCAD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:12:08,488 | INFO     | [CADJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:13:08,726 | INFO     | [NZDCAD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 13:16:09,001 | INFO     | [GBPUSD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:17:39,089 | INFO     | [USDCHF] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:24:09,569 | INFO     | [EURJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:24:09,676 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-20 13:24:09,947 | INFO     | TRADE OUVERT | USDJPY | BUY | lot=1.87 | mode=0
+2026-04-20 13:24:10,172 | INFO     | SL/TP APPLIQUES | USDJPY | SL=158.621 TP=158.936
+2026-04-20 13:24:40,201 | INFO     | [EURNZD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:24:40,205 | INFO     | [GBPNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:25:10,235 | INFO     | [EURNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:25:10,237 | INFO     | [GBPAUD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:25:10,316 | INFO     | Modèle GBPJPY (re)chargé.
+2026-04-20 13:25:10,616 | INFO     | TRADE OUVERT | GBPJPY | BUY | lot=1.86 | mode=0
+2026-04-20 13:25:10,741 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=214.519 TP=214.834
+2026-04-20 13:25:10,742 | INFO     | [USDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:26:10,800 | INFO     | [EURAUD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:26:10,803 | INFO     | [EURCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:26:40,987 | INFO     | [GBPJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:26:40,990 | INFO     | [EURJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:27:11,007 | INFO     | [USDJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:27:11,209 | INFO     | Modèle CADJPY (re)chargé.
+2026-04-20 13:27:11,517 | INFO     | TRADE OUVERT | CADJPY | BUY | lot=1.86 | mode=0
+2026-04-20 13:27:11,630 | INFO     | SL/TP APPLIQUES | CADJPY | SL=115.827 TP=116.142
+2026-04-20 13:27:41,809 | INFO     | [EURUSD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:27:41,815 | INFO     | [NZDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:27:41,816 | INFO     | [USDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:29:42,082 | INFO     | [AUDUSD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:30:12,120 | INFO     | [EURAUD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:32:42,461 | INFO     | [GBPCHF] Sell 50% TP atteint, partial 50% pris et BE.
+2026-04-20 13:37:12,801 | INFO     | [CHFJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:39:43,184 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-20 13:39:43,634 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=1.99 | mode=0
+2026-04-20 13:39:43,901 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29703 TP=2.30018
+2026-04-20 13:40:14,107 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-20 13:40:14,402 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=1.99 | mode=0
+2026-04-20 13:40:14,553 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99975 TP=2.0029
+2026-04-20 13:40:14,674 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-20 13:40:15,097 | INFO     | TRADE OUVERT | GBPAUD | SELL | lot=1.63 | mode=0
+2026-04-20 13:40:15,280 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.88849 TP=1.88534
+2026-04-20 13:40:15,618 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.91 | mode=0
+2026-04-20 13:40:15,782 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.77908 TP=0.78223
+2026-04-20 13:41:16,049 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-20 13:41:16,452 | INFO     | TRADE OUVERT | EURCHF | BUY | lot=0.91 | mode=0
+2026-04-20 13:41:16,640 | INFO     | SL/TP APPLIQUES | EURCHF | SL=0.9174 TP=0.92055
+2026-04-20 13:41:46,805 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-20 13:41:47,234 | INFO     | TRADE OUVERT | EURJPY | BUY | lot=1.86 | mode=0
+2026-04-20 13:41:47,392 | INFO     | SL/TP APPLIQUES | EURJPY | SL=186.745 TP=187.06
+2026-04-20 13:42:47,472 | INFO     | [AUDNZD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:42:47,719 | INFO     | Modèle NZDCAD (re)chargé.
+2026-04-20 13:42:48,137 | INFO     | TRADE OUVERT | NZDCAD | SELL | lot=1.6 | mode=0
+2026-04-20 13:42:48,281 | INFO     | SL/TP APPLIQUES | NZDCAD | SL=0.80626 TP=0.80311
+2026-04-20 13:42:48,475 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-20 13:42:48,844 | INFO     | TRADE OUVERT | USDCAD | BUY | lot=1.6 | mode=0
+2026-04-20 13:42:49,174 | INFO     | SL/TP APPLIQUES | USDCAD | SL=1.36738 TP=1.37053
+2026-04-20 13:43:34,696 | WARNING  | ACTION MANUELLE : 8 positions fermées (Filtre: all).
+2026-04-20 13:43:49,555 | INFO     | [GBPAUD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:43:49,555 | INFO     | [GBPCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:43:49,556 | INFO     | [GBPJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:43:49,557 | INFO     | [GBPNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:43:49,558 | INFO     | [NZDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:43:49,559 | INFO     | [NZDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:43:49,560 | INFO     | [NZDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:43:49,560 | INFO     | [NZDUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:44:01,887 | WARNING  | ACTION MANUELLE : 0 positions fermées (Filtre: all).
+2026-04-20 13:44:03,905 | WARNING  | ACTION MANUELLE : 0 positions fermées (Filtre: all).
+2026-04-20 13:44:19,580 | INFO     | [USDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:44:49,602 | INFO     | [AUDUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:44:49,604 | INFO     | [CADCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:44:49,606 | INFO     | [EURCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:44:49,610 | INFO     | [EURUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:44:49,612 | INFO     | [GBPCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:44:49,614 | INFO     | [GBPUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:19,659 | INFO     | [AUDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:19,660 | INFO     | [AUDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:19,660 | INFO     | [AUDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:19,661 | INFO     | [AUDNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:19,661 | INFO     | [CADJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:19,787 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-20 13:45:20,171 | INFO     | TRADE OUVERT | EURAUD | BUY | lot=1.65 | mode=0
+2026-04-20 13:45:20,483 | INFO     | SL/TP APPLIQUES | EURAUD | SL=1.64262 TP=1.64577
+2026-04-20 13:45:20,487 | INFO     | [EURCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:20,489 | INFO     | [EURGBP] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:20,490 | INFO     | [EURJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:20,491 | INFO     | [EURNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:20,495 | INFO     | [USDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:45:20,496 | INFO     | [USDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 13:48:08,529 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-20 13:48:08,530 | INFO     | Thread de contrôle manuel activé.
+2026-04-20 13:48:10,360 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-20 13:48:10,471 | INFO     | LEVIER COMPTE : 1:100
+2026-04-20 13:48:10,780 | INFO     | TRADE OUVERT | AUDCAD | BUY | lot=1.62 | mode=0
+2026-04-20 13:48:11,037 | INFO     | SL/TP APPLIQUES | AUDCAD | SL=0.97938 TP=0.98253
+2026-04-20 13:48:11,102 | INFO     | Modèle AUDCHF (re)chargé.
+2026-04-20 13:48:11,429 | INFO     | TRADE OUVERT | AUDCHF | BUY | lot=0.92 | mode=0
+2026-04-20 13:48:11,828 | INFO     | SL/TP APPLIQUES | AUDCHF | SL=0.55802 TP=0.56117
+2026-04-20 13:48:11,991 | INFO     | Modèle AUDJPY (re)chargé.
+2026-04-20 13:48:12,287 | INFO     | TRADE OUVERT | AUDJPY | BUY | lot=1.87 | mode=0
+2026-04-20 13:48:12,517 | INFO     | SL/TP APPLIQUES | AUDJPY | SL=113.603 TP=113.918
+2026-04-20 13:48:12,636 | INFO     | Modèle AUDNZD (re)chargé.
+2026-04-20 13:48:12,897 | INFO     | TRADE OUVERT | AUDNZD | BUY | lot=2.01 | mode=0
+2026-04-20 13:48:13,208 | INFO     | SL/TP APPLIQUES | AUDNZD | SL=1.21625 TP=1.2194
+2026-04-20 13:48:13,374 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-20 13:48:13,643 | INFO     | TRADE OUVERT | AUDUSD | BUY | lot=1.18 | mode=0
+2026-04-20 13:48:13,823 | INFO     | SL/TP APPLIQUES | AUDUSD | SL=0.71599 TP=0.71914
+2026-04-20 13:48:13,954 | INFO     | Modèle CADCHF (re)chargé.
+2026-04-20 13:48:14,309 | INFO     | TRADE OUVERT | CADCHF | BUY | lot=0.92 | mode=0
+2026-04-20 13:48:14,445 | INFO     | SL/TP APPLIQUES | CADCHF | SL=0.56927 TP=0.57242
+2026-04-20 13:48:14,705 | INFO     | Modèle CADJPY (re)chargé.
+2026-04-20 13:48:15,048 | INFO     | TRADE OUVERT | CADJPY | BUY | lot=1.87 | mode=0
+2026-04-20 13:48:15,175 | INFO     | SL/TP APPLIQUES | CADJPY | SL=115.891 TP=116.206
+2026-04-20 13:48:15,244 | INFO     | Modèle CHFJPY (re)chargé.
+2026-04-20 13:48:15,464 | INFO     | TRADE OUVERT | CHFJPY | BUY | lot=1.87 | mode=0
+2026-04-20 13:48:15,809 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=203.329 TP=203.644
+2026-04-20 13:48:15,881 | INFO     | Modèle EURCAD (re)chargé.
+2026-04-20 13:48:16,314 | INFO     | TRADE OUVERT | EURCAD | BUY | lot=1.62 | mode=0
+2026-04-20 13:48:16,443 | INFO     | SL/TP APPLIQUES | EURCAD | SL=1.61008 TP=1.61323
+2026-04-20 13:48:16,510 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-20 13:48:16,671 | INFO     | TRADE OUVERT | EURCHF | BUY | lot=0.92 | mode=0
+2026-04-20 13:48:16,828 | INFO     | SL/TP APPLIQUES | EURCHF | SL=0.91758 TP=0.92073
+2026-04-20 13:48:16,877 | INFO     | Modèle EURGBP (re)chargé.
+2026-04-20 13:48:17,122 | INFO     | TRADE OUVERT | EURGBP | BUY | lot=0.87 | mode=0
+2026-04-20 13:48:17,262 | INFO     | SL/TP APPLIQUES | EURGBP | SL=0.86949 TP=0.87264
+2026-04-20 13:48:17,346 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-20 13:48:17,676 | INFO     | TRADE OUVERT | EURJPY | BUY | lot=1.87 | mode=0
+2026-04-20 13:48:17,821 | INFO     | SL/TP APPLIQUES | EURJPY | SL=186.739 TP=187.054
+2026-04-20 13:48:17,877 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-20 13:48:18,086 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=2.01 | mode=0
+2026-04-20 13:48:18,289 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99917 TP=2.00232
+2026-04-20 13:48:18,351 | INFO     | Modèle EURUSD (re)chargé.
+2026-04-20 13:48:18,582 | INFO     | TRADE OUVERT | EURUSD | SELL | lot=1.18 | mode=0
+2026-04-20 13:48:18,969 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.17899 TP=1.17584
+2026-04-20 13:48:19,085 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-20 13:48:19,312 | INFO     | TRADE OUVERT | GBPAUD | SELL | lot=1.65 | mode=0
+2026-04-20 13:48:19,544 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.8888 TP=1.88565
+2026-04-20 13:48:19,640 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-20 13:48:20,210 | INFO     | TRADE OUVERT | GBPCAD | SELL | lot=1.62 | mode=0
+2026-04-20 13:48:20,613 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.85188 TP=1.84873
+2026-04-20 13:48:20,773 | INFO     | Modèle GBPCHF (re)chargé.
+2026-04-20 13:48:21,204 | INFO     | TRADE OUVERT | GBPCHF | BUY | lot=0.92 | mode=0
+2026-04-20 13:48:21,356 | INFO     | SL/TP APPLIQUES | GBPCHF | SL=1.05433 TP=1.05748
+2026-04-20 13:48:21,578 | INFO     | Modèle GBPJPY (re)chargé.
+2026-04-20 13:48:21,833 | INFO     | TRADE OUVERT | GBPJPY | BUY | lot=1.87 | mode=0
+2026-04-20 13:48:21,960 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=214.574 TP=214.889
+2026-04-20 13:48:22,015 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-20 13:48:22,432 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=2.01 | mode=0
+2026-04-20 13:48:22,592 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29684 TP=2.29999
+2026-04-20 13:48:22,652 | INFO     | Modèle GBPUSD (re)chargé.
+2026-04-20 13:48:22,922 | INFO     | TRADE OUVERT | GBPUSD | SELL | lot=1.18 | mode=0
+2026-04-20 13:48:23,155 | INFO     | SL/TP APPLIQUES | GBPUSD | SL=1.35452 TP=1.35137
+2026-04-20 13:48:23,243 | INFO     | Modèle NZDCAD (re)chargé.
+2026-04-20 13:48:23,472 | INFO     | TRADE OUVERT | NZDCAD | SELL | lot=1.62 | mode=0
+2026-04-20 13:48:23,739 | INFO     | SL/TP APPLIQUES | NZDCAD | SL=0.80646 TP=0.80331
+2026-04-20 13:48:23,806 | INFO     | Modèle NZDCHF (re)chargé.
+2026-04-20 13:48:24,014 | INFO     | TRADE OUVERT | NZDCHF | SELL | lot=0.92 | mode=0
+2026-04-20 13:48:24,370 | INFO     | SL/TP APPLIQUES | NZDCHF | SL=0.46011 TP=0.45696
+2026-04-20 13:48:24,484 | INFO     | Modèle NZDJPY (re)chargé.
+2026-04-20 13:48:24,942 | INFO     | TRADE OUVERT | NZDJPY | SELL | lot=1.87 | mode=0
+2026-04-20 13:48:25,211 | INFO     | SL/TP APPLIQUES | NZDJPY | SL=93.504 TP=93.189
+2026-04-20 13:48:25,312 | INFO     | Modèle NZDUSD (re)chargé.
+2026-04-20 13:48:25,663 | INFO     | TRADE OUVERT | NZDUSD | SELL | lot=1.18 | mode=0
+2026-04-20 13:48:25,820 | INFO     | SL/TP APPLIQUES | NZDUSD | SL=0.58999 TP=0.58684
+2026-04-20 13:48:25,980 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-20 13:48:26,304 | INFO     | TRADE OUVERT | USDCAD | BUY | lot=1.62 | mode=0
+2026-04-20 13:48:26,539 | INFO     | SL/TP APPLIQUES | USDCAD | SL=1.36659 TP=1.36974
+2026-04-20 13:48:26,595 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-20 13:48:26,910 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.92 | mode=0
+2026-04-20 13:48:27,105 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.77865 TP=0.7818
+2026-04-20 13:48:27,258 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-20 13:48:27,545 | INFO     | TRADE OUVERT | USDJPY | BUY | lot=1.87 | mode=0
+2026-04-20 13:48:27,684 | INFO     | SL/TP APPLIQUES | USDJPY | SL=158.481 TP=158.796
+2026-04-20 13:50:27,859 | INFO     | [EURAUD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 13:50:27,862 | INFO     | [EURNZD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 15:36:10,577 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-20 15:36:10,579 | INFO     | Thread de contrôle manuel activé.
+2026-04-20 15:36:10,994 | INFO     | [NZDCAD] Sell 50% TP atteint, partial 50% pris et BE.
+2026-04-20 15:36:11,156 | INFO     | [NZDJPY] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 15:36:13,682 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-20 15:36:13,809 | INFO     | LEVIER COMPTE : 1:100
+2026-04-20 15:36:14,129 | INFO     | TRADE OUVERT | AUDCAD | BUY | lot=1.62 | mode=0
+2026-04-20 15:36:14,355 | INFO     | SL/TP APPLIQUES | AUDCAD | SL=0.97827 TP=0.98142
+2026-04-20 15:36:14,471 | INFO     | Modèle AUDCHF (re)chargé.
+2026-04-20 15:36:15,247 | INFO     | TRADE OUVERT | AUDCHF | SELL | lot=0.92 | mode=0
+2026-04-20 15:36:15,500 | INFO     | SL/TP APPLIQUES | AUDCHF | SL=0.55886 TP=0.55571
+2026-04-20 15:36:15,607 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-20 15:36:15,983 | INFO     | TRADE OUVERT | AUDUSD | BUY | lot=1.18 | mode=0
+2026-04-20 15:36:16,099 | INFO     | SL/TP APPLIQUES | AUDUSD | SL=0.71646 TP=0.71961
+2026-04-20 15:36:16,207 | INFO     | Modèle CADJPY (re)chargé.
+2026-04-20 15:36:16,499 | INFO     | TRADE OUVERT | CADJPY | SELL | lot=1.88 | mode=0
+2026-04-20 15:36:16,642 | INFO     | SL/TP APPLIQUES | CADJPY | SL=116.288 TP=115.973
+2026-04-20 15:36:16,752 | INFO     | Modèle CHFJPY (re)chargé.
+2026-04-20 15:36:16,981 | INFO     | TRADE OUVERT | CHFJPY | SELL | lot=1.88 | mode=0
+2026-04-20 15:36:17,117 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=203.985 TP=203.67
+2026-04-20 15:36:17,216 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-20 15:36:17,439 | INFO     | TRADE OUVERT | EURAUD | BUY | lot=1.65 | mode=0
+2026-04-20 15:36:17,589 | INFO     | SL/TP APPLIQUES | EURAUD | SL=1.64179 TP=1.64494
+2026-04-20 15:36:17,715 | INFO     | Modèle EURCAD (re)chargé.
+2026-04-20 15:36:18,059 | INFO     | TRADE OUVERT | EURCAD | BUY | lot=1.62 | mode=0
+2026-04-20 15:36:18,268 | INFO     | SL/TP APPLIQUES | EURCAD | SL=1.60743 TP=1.61058
+2026-04-20 15:36:18,529 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-20 15:36:18,851 | INFO     | TRADE OUVERT | EURCHF | BUY | lot=0.92 | mode=0
+2026-04-20 15:36:18,971 | INFO     | SL/TP APPLIQUES | EURCHF | SL=0.91569 TP=0.91884
+2026-04-20 15:36:19,348 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-20 15:36:19,688 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=2.01 | mode=0
+2026-04-20 15:36:19,984 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99881 TP=2.00196
+2026-04-20 15:36:20,156 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-20 15:36:20,405 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=1.62 | mode=0
+2026-04-20 15:36:20,533 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.8468 TP=1.84995
+2026-04-20 15:36:20,764 | INFO     | Modèle GBPCHF (re)chargé.
+2026-04-20 15:36:21,128 | INFO     | TRADE OUVERT | GBPCHF | BUY | lot=0.92 | mode=0
+2026-04-20 15:36:21,248 | INFO     | SL/TP APPLIQUES | GBPCHF | SL=1.05203 TP=1.05518
+2026-04-20 15:36:21,398 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-20 15:36:21,751 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=2.01 | mode=0
+2026-04-20 15:36:22,062 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29634 TP=2.29949
+2026-04-20 15:36:22,235 | INFO     | Modèle GBPUSD (re)chargé.
+2026-04-20 15:36:22,830 | INFO     | TRADE OUVERT | GBPUSD | SELL | lot=1.18 | mode=0
+2026-04-20 15:36:23,139 | INFO     | SL/TP APPLIQUES | GBPUSD | SL=1.35457 TP=1.35142
+2026-04-20 15:36:23,259 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-20 15:36:23,510 | INFO     | TRADE OUVERT | USDCAD | BUY | lot=1.62 | mode=0
+2026-04-20 15:36:23,742 | INFO     | SL/TP APPLIQUES | USDCAD | SL=1.36409 TP=1.36724
+2026-04-20 15:36:23,963 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-20 15:36:24,458 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.92 | mode=0
+2026-04-20 15:36:24,653 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.77691 TP=0.78006
+2026-04-20 15:36:24,813 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-20 15:36:25,050 | INFO     | TRADE OUVERT | USDJPY | BUY | lot=1.88 | mode=0
+2026-04-20 15:36:25,209 | INFO     | SL/TP APPLIQUES | USDJPY | SL=158.514 TP=158.829
+2026-04-20 15:38:25,329 | INFO     | [EURUSD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 15:38:55,358 | INFO     | [CADCHF] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 15:38:55,509 | INFO     | [EURJPY] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 15:38:55,511 | INFO     | [GBPUSD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 15:38:55,517 | INFO     | [EURUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 15:42:16,420 | INFO     | [USDCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 15:43:47,468 | INFO     | [USDJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 15:45:18,711 | INFO     | [CADJPY] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 15:47:26,738 | INFO     | [EURCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 15:47:57,161 | INFO     | [GBPJPY] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 15:47:57,162 | INFO     | [AUDCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 15:47:57,413 | INFO     | [GBPCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 15:47:57,433 | INFO     | [CADJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 15:48:27,778 | INFO     | [AUDJPY] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 15:51:43,534 | INFO     | [GBPNZD] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 15:54:14,481 | INFO     | Modèle EURUSD (re)chargé.
+2026-04-20 15:54:14,969 | INFO     | TRADE OUVERT | EURUSD | BUY | lot=1.18 | mode=0
+2026-04-20 15:54:15,142 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.17741 TP=1.18056
+2026-04-20 16:01:02,841 | WARNING  | ACTION MANUELLE : 8 positions fermées (Filtre: all).
+2026-04-20 16:01:06,517 | WARNING  | ACTION MANUELLE : 0 positions fermées (Filtre: all).
+2026-04-20 16:01:17,646 | WARNING  | ACTION MANUELLE : 0 positions fermées (Filtre: winners).
+2026-04-20 16:01:22,502 | INFO     | [GBPAUD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:01:22,509 | INFO     | [GBPCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:01:22,516 | INFO     | [GBPJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:01:22,534 | INFO     | [GBPNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:01:22,543 | INFO     | [NZDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:01:22,553 | INFO     | [NZDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:01:22,576 | INFO     | [NZDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:01:22,581 | INFO     | [NZDUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:01:51,690 | WARNING  | ACTION MANUELLE : 0 positions fermées (Filtre: all).
+2026-04-20 16:01:56,271 | WARNING  | ACTION MANUELLE : 0 positions fermées (Filtre: winners).
+2026-04-20 16:01:58,168 | WARNING  | ACTION MANUELLE : 0 positions fermées (Filtre: losers).
+2026-04-20 16:02:01,972 | CRITICAL | Interruption utilisateur : Arrêt total...
+2026-04-20 16:02:45,053 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-20 16:02:45,073 | INFO     | Thread de contrôle manuel activé.
+2026-04-20 16:02:45,098 | INFO     | [AUDJPY] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 16:02:45,112 | INFO     | [EURJPY] Buy 50% TP atteint, partial 50% pris et BE.
+2026-04-20 16:02:45,120 | INFO     | [GBPUSD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 16:03:36,846 | INFO     | Modèle CADJPY (re)chargé.
+2026-04-20 16:03:37,240 | INFO     | LEVIER COMPTE : 1:100
+2026-04-20 16:03:37,383 | INFO     | TRADE OUVERT | CADJPY | SELL | lot=1.9 | mode=0
+2026-04-20 16:03:37,514 | INFO     | SL/TP APPLIQUES | CADJPY | SL=116.339 TP=116.024
+2026-04-20 16:03:37,936 | INFO     | Modèle CHFJPY (re)chargé.
+2026-04-20 16:03:38,464 | INFO     | TRADE OUVERT | CHFJPY | SELL | lot=1.9 | mode=0
+2026-04-20 16:03:38,601 | INFO     | SL/TP APPLIQUES | CHFJPY | SL=204.015 TP=203.7
+2026-04-20 16:03:38,939 | INFO     | Modèle EURAUD (re)chargé.
+2026-04-20 16:03:39,351 | INFO     | TRADE OUVERT | EURAUD | BUY | lot=1.67 | mode=0
+2026-04-20 16:03:39,474 | INFO     | SL/TP APPLIQUES | EURAUD | SL=1.6421 TP=1.64525
+2026-04-20 16:03:39,812 | INFO     | Modèle EURCAD (re)chargé.
+2026-04-20 16:03:40,283 | INFO     | TRADE OUVERT | EURCAD | BUY | lot=1.63 | mode=0
+2026-04-20 16:03:40,602 | INFO     | SL/TP APPLIQUES | EURCAD | SL=1.60789 TP=1.61104
+2026-04-20 16:03:40,954 | INFO     | Modèle EURCHF (re)chargé.
+2026-04-20 16:03:41,289 | INFO     | TRADE OUVERT | EURCHF | BUY | lot=0.93 | mode=0
+2026-04-20 16:03:41,442 | INFO     | SL/TP APPLIQUES | EURCHF | SL=0.9162 TP=0.91935
+2026-04-20 16:03:41,642 | INFO     | Modèle EURGBP (re)chargé.
+2026-04-20 16:03:41,989 | INFO     | TRADE OUVERT | EURGBP | BUY | lot=0.88 | mode=0
+2026-04-20 16:03:42,105 | INFO     | SL/TP APPLIQUES | EURGBP | SL=0.86945 TP=0.8726
+2026-04-20 16:03:42,284 | INFO     | Modèle EURJPY (re)chargé.
+2026-04-20 16:03:42,612 | INFO     | TRADE OUVERT | EURJPY | SELL | lot=1.9 | mode=0
+2026-04-20 16:03:42,743 | INFO     | SL/TP APPLIQUES | EURJPY | SL=187.117 TP=186.802
+2026-04-20 16:03:43,045 | INFO     | Modèle EURNZD (re)chargé.
+2026-04-20 16:03:43,287 | INFO     | TRADE OUVERT | EURNZD | BUY | lot=2.03 | mode=0
+2026-04-20 16:03:43,416 | INFO     | SL/TP APPLIQUES | EURNZD | SL=1.99995 TP=2.0031
+2026-04-20 16:03:43,604 | INFO     | Modèle EURUSD (re)chargé.
+2026-04-20 16:03:43,869 | INFO     | TRADE OUVERT | EURUSD | BUY | lot=1.19 | mode=0
+2026-04-20 16:03:44,025 | INFO     | SL/TP APPLIQUES | EURUSD | SL=1.1779 TP=1.18105
+2026-04-20 16:03:44,327 | INFO     | Modèle GBPAUD (re)chargé.
+2026-04-20 16:03:44,648 | INFO     | TRADE OUVERT | GBPAUD | SELL | lot=1.67 | mode=0
+2026-04-20 16:03:44,767 | INFO     | SL/TP APPLIQUES | GBPAUD | SL=1.88862 TP=1.88547
+2026-04-20 16:03:45,028 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-20 16:03:45,413 | INFO     | Modèle GBPCHF (re)chargé.
+2026-04-20 16:03:45,879 | INFO     | TRADE OUVERT | GBPCHF | BUY | lot=0.93 | mode=0
+2026-04-20 16:03:46,020 | INFO     | SL/TP APPLIQUES | GBPCHF | SL=1.05284 TP=1.05599
+2026-04-20 16:03:46,512 | INFO     | Modèle GBPJPY (re)chargé.
+2026-04-20 16:03:47,039 | INFO     | TRADE OUVERT | GBPJPY | SELL | lot=1.9 | mode=0
+2026-04-20 16:03:47,212 | INFO     | SL/TP APPLIQUES | GBPJPY | SL=214.98 TP=214.665
+2026-04-20 16:03:47,557 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-20 16:03:48,113 | INFO     | TRADE OUVERT | GBPNZD | BUY | lot=2.03 | mode=0
+2026-04-20 16:03:48,243 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29811 TP=2.30126
+2026-04-20 16:03:48,590 | INFO     | Modèle GBPUSD (re)chargé.
+2026-04-20 16:03:49,050 | INFO     | TRADE OUVERT | GBPUSD | SELL | lot=1.19 | mode=0
+2026-04-20 16:03:49,176 | INFO     | SL/TP APPLIQUES | GBPUSD | SL=1.35515 TP=1.352
+2026-04-20 16:03:49,593 | INFO     | Modèle NZDCAD (re)chargé.
+2026-04-20 16:03:50,102 | INFO     | TRADE OUVERT | NZDCAD | BUY | lot=1.63 | mode=0
+2026-04-20 16:03:50,235 | INFO     | SL/TP APPLIQUES | NZDCAD | SL=0.80314 TP=0.80629
+2026-04-20 16:03:50,717 | INFO     | Modèle NZDCHF (re)chargé.
+2026-04-20 16:03:51,179 | INFO     | TRADE OUVERT | NZDCHF | BUY | lot=0.93 | mode=0
+2026-04-20 16:03:51,296 | INFO     | SL/TP APPLIQUES | NZDCHF | SL=0.45747 TP=0.46062
+2026-04-20 16:03:51,910 | INFO     | Modèle NZDJPY (re)chargé.
+2026-04-20 16:03:52,528 | INFO     | TRADE OUVERT | NZDJPY | SELL | lot=1.9 | mode=0
+2026-04-20 16:03:52,668 | INFO     | SL/TP APPLIQUES | NZDJPY | SL=93.562 TP=93.247
+2026-04-20 16:03:53,084 | INFO     | Modèle NZDUSD (re)chargé.
+2026-04-20 16:03:53,574 | INFO     | TRADE OUVERT | NZDUSD | SELL | lot=1.19 | mode=0
+2026-04-20 16:03:53,846 | INFO     | SL/TP APPLIQUES | NZDUSD | SL=0.58995 TP=0.5868
+2026-04-20 16:03:54,302 | INFO     | Modèle USDCAD (re)chargé.
+2026-04-20 16:03:54,764 | INFO     | TRADE OUVERT | USDCAD | BUY | lot=1.63 | mode=0
+2026-04-20 16:03:54,922 | INFO     | SL/TP APPLIQUES | USDCAD | SL=1.36403 TP=1.36718
+2026-04-20 16:03:55,333 | INFO     | Modèle USDCHF (re)chargé.
+2026-04-20 16:03:55,790 | INFO     | TRADE OUVERT | USDCHF | BUY | lot=0.93 | mode=0
+2026-04-20 16:03:55,912 | INFO     | SL/TP APPLIQUES | USDCHF | SL=0.77721 TP=0.78036
+2026-04-20 16:03:56,346 | INFO     | Modèle USDJPY (re)chargé.
+2026-04-20 16:03:56,826 | INFO     | TRADE OUVERT | USDJPY | BUY | lot=1.9 | mode=0
+2026-04-20 16:03:56,961 | INFO     | SL/TP APPLIQUES | USDJPY | SL=158.595 TP=158.91
+2026-04-20 16:04:27,570 | INFO     | [AUDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:04:27,574 | INFO     | [AUDCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:04:27,578 | INFO     | [AUDJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:04:27,581 | INFO     | [AUDNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:04:27,584 | INFO     | [AUDUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:04:27,587 | INFO     | [CADCHF] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:04:28,381 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=1.63 | mode=0
+2026-04-20 16:04:28,556 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.84707 TP=1.85022
+2026-04-20 16:07:00,023 | INFO     | [EURCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:12:37,519 | INFO     | [GBPNZD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:13:37,890 | INFO     | [CADJPY] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 16:13:38,057 | INFO     | [GBPCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:15:08,512 | INFO     | [USDCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:21:41,568 | INFO     | [EURAUD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:21:41,899 | INFO     | [NZDCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:21:41,904 | INFO     | [USDJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:21:42,334 | INFO     | Modèle AUDCAD (re)chargé.
+2026-04-20 16:21:42,668 | INFO     | TRADE OUVERT | AUDCAD | BUY | lot=1.62 | mode=0
+2026-04-20 16:21:42,839 | INFO     | SL/TP APPLIQUES | AUDCAD | SL=0.97798 TP=0.98113
+2026-04-20 16:21:43,171 | INFO     | Modèle AUDCHF (re)chargé.
+2026-04-20 16:21:43,768 | INFO     | TRADE OUVERT | AUDCHF | BUY | lot=0.92 | mode=0
+2026-04-20 16:21:43,907 | INFO     | SL/TP APPLIQUES | AUDCHF | SL=0.55743 TP=0.56058
+2026-04-20 16:21:44,168 | INFO     | Modèle AUDJPY (re)chargé.
+2026-04-20 16:21:44,537 | INFO     | TRADE OUVERT | AUDJPY | SELL | lot=1.89 | mode=0
+2026-04-20 16:21:44,724 | INFO     | SL/TP APPLIQUES | AUDJPY | SL=113.927 TP=113.612
+2026-04-20 16:21:44,954 | INFO     | Modèle AUDNZD (re)chargé.
+2026-04-20 16:21:45,278 | INFO     | TRADE OUVERT | AUDNZD | SELL | lot=2.02 | mode=0
+2026-04-20 16:21:45,419 | INFO     | SL/TP APPLIQUES | AUDNZD | SL=1.21896 TP=1.21581
+2026-04-20 16:21:45,639 | INFO     | Modèle AUDUSD (re)chargé.
+2026-04-20 16:21:46,079 | INFO     | TRADE OUVERT | AUDUSD | SELL | lot=1.19 | mode=0
+2026-04-20 16:21:46,249 | INFO     | SL/TP APPLIQUES | AUDUSD | SL=0.71851 TP=0.71536
+2026-04-20 16:21:46,414 | INFO     | Modèle CADCHF (re)chargé.
+2026-04-20 16:21:46,685 | INFO     | TRADE OUVERT | CADCHF | BUY | lot=0.92 | mode=0
+2026-04-20 16:21:46,822 | INFO     | SL/TP APPLIQUES | CADCHF | SL=0.5695 TP=0.57265
+2026-04-20 16:21:46,824 | INFO     | [EURCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:21:46,825 | INFO     | [GBPCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:21:46,826 | INFO     | [USDCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:30:26,340 | INFO     | [GBPJPY] Sell 50% TP atteint, partial 50% pris et BE.
+2026-04-20 16:35:00,316 | INFO     | [EURUSD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:40:34,780 | INFO     | [AUDCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 16:40:35,239 | INFO     | Modèle EURCAD (re)chargé.
+2026-04-20 16:40:35,655 | INFO     | TRADE OUVERT | EURCAD | BUY | lot=1.63 | mode=0
+2026-04-20 16:40:35,795 | INFO     | SL/TP APPLIQUES | EURCAD | SL=1.60698 TP=1.61013
+2026-04-20 16:40:36,155 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-20 16:40:36,466 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=1.63 | mode=0
+2026-04-20 16:40:36,600 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.84625 TP=1.8494
+2026-04-20 16:40:37,090 | INFO     | TRADE OUVERT | USDCAD | SELL | lot=1.63 | mode=0
+2026-04-20 16:40:37,229 | INFO     | SL/TP APPLIQUES | USDCAD | SL=1.36547 TP=1.36232
+2026-04-20 16:49:39,406 | INFO     | [GBPNZD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 16:50:10,065 | INFO     | [EURNZD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:07:05,793 | INFO     | Modèle GBPNZD (re)chargé.
+2026-04-20 17:07:06,394 | INFO     | TRADE OUVERT | GBPNZD | SELL | lot=2.02 | mode=0
+2026-04-20 17:07:06,550 | INFO     | SL/TP APPLIQUES | GBPNZD | SL=2.29879 TP=2.29564
+2026-04-20 17:23:41,242 | INFO     | [CADJPY] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 17:28:49,756 | INFO     | [GBPCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:30:22,544 | INFO     | Modèle XAUUSD (re)chargé.
+2026-04-20 17:30:22,613 | INFO     | Paramètres Spécifiques OR (XAU) : SL=250pts, TP=1000pts
+2026-04-20 17:30:22,773 | INFO     | TRADE OUVERT | XAUUSD | BUY | lot=0.42 | mode=0
+2026-04-20 17:30:23,042 | INFO     | SL/TP APPLIQUES | XAUUSD | SL=4809.4 TP=4831.9
+2026-04-20 17:30:53,213 | INFO     | [XAUUSD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:32:53,406 | INFO     | [GBPCAD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 17:32:53,410 | INFO     | [XAUUSD] Trade clôturé. Entrée en pause pendant 15 minutes pour éviter le sur-trading.
+2026-04-20 17:33:23,436 | INFO     | [EURCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:38:55,478 | INFO     | TRADE OUVERT | CADJPY | BUY | lot=1.89 | mode=0
+2026-04-20 17:38:55,603 | INFO     | SL/TP APPLIQUES | CADJPY | SL=116.261 TP=116.576
+2026-04-20 17:41:12,082 | INFO     | === SCRIPT DÉMARRÉ ===
+2026-04-20 17:41:12,084 | INFO     | Thread de contrôle manuel activé.
+2026-04-20 17:41:12,087 | INFO     | [EURUSD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:41:13,327 | INFO     | Modèle GBPCAD (re)chargé.
+2026-04-20 17:41:13,392 | INFO     | LEVIER COMPTE : 1:100
+2026-04-20 17:41:13,581 | INFO     | TRADE OUVERT | GBPCAD | BUY | lot=1.62 | mode=0
+2026-04-20 17:41:13,737 | INFO     | SL/TP APPLIQUES | GBPCAD | SL=1.84594 TP=1.84909
+2026-04-20 17:41:13,905 | INFO     | Modèle XAUUSD (re)chargé.
+2026-04-20 17:41:13,957 | INFO     | Paramètres Spécifiques OR (XAU) : SL=250pts, TP=1000pts
+2026-04-20 17:41:14,326 | INFO     | TRADE OUVERT | XAUUSD | SELL | lot=0.42 | mode=0
+2026-04-20 17:41:14,560 | INFO     | SL/TP APPLIQUES | XAUUSD | SL=4812.65 TP=4790.15
+2026-04-20 17:42:44,818 | INFO     | [NZDCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:45:14,961 | INFO     | [CADJPY] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:47:15,269 | INFO     | [GBPNZD] Sell 50% SL atteint, volume reduit par 2.
+2026-04-20 17:52:15,676 | INFO     | [GBPCAD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:52:45,697 | INFO     | [EURAUD] Buy 50% SL atteint, volume reduit par 2.
+2026-04-20 17:52:45,699 | INFO     | [EURCAD] Buy 50% SL atteint, volume reduit par 2.

@@ -13,6 +13,8 @@ import colorlog
 from rich.console import Console
 from logging.handlers import RotatingFileHandler
 from datetime import datetime
+import threading
+import sys
 
 console = Console()
 
@@ -55,7 +57,7 @@ ERROR_COUNTS = {}
 MAX_SYMBOL_ERRORS = 10
 
 risk = RiskManager(
-    max_daily_loss_pct=10.0,
+    max_daily_loss_pct=100.0,
     max_daily_loss_fixed=5000.0,
     max_drawdown_pct=10.0,
     max_open_trades=1000,
@@ -162,6 +164,82 @@ def move_sl_to_breakeven(pos, breakeven_price):
         "tp": pos.tp
     }
     return mt5.order_send(request)
+
+def close_all_filtered(filter_mode='all'):
+    """Fermeture d'urgence ou sélective des positions."""
+    positions = mt5.positions_get()
+    if not positions:
+        logger.info("Aucune position ouverte à fermer.")
+        return
+
+    closed_count = 0
+    for pos in positions:
+        # Profit net incluant swap et commission si dispo
+        profit = pos.profit + getattr(pos, 'swap', 0) + getattr(pos, 'commission', 0)
+        
+        should_close = False
+        if filter_mode == 'all':
+            should_close = True
+        elif filter_mode == 'winners' and profit > 0:
+            should_close = True
+        elif filter_mode == 'losers' and profit < 0:
+            should_close = True
+            
+        if should_close:
+            symbol = pos.symbol
+            tick = mt5.symbol_info_tick(symbol)
+            if tick is None: continue
+            
+            request = {
+                "action": mt5.TRADE_ACTION_DEAL,
+                "symbol": symbol,
+                "volume": pos.volume,
+                "type": mt5.ORDER_TYPE_SELL if pos.type == mt5.ORDER_TYPE_BUY else mt5.ORDER_TYPE_BUY,
+                "position": pos.ticket,
+                "price": tick.bid if pos.type == mt5.ORDER_TYPE_BUY else tick.ask,
+                "magic": MAGIC,
+                "comment": f"Man: {filter_mode[:3]}",
+                "type_time": mt5.ORDER_TIME_GTC,
+                "type_filling": mt5.ORDER_FILLING_IOC,
+            }
+            res = mt5.order_send(request)
+            if res and res.retcode == mt5.TRADE_RETCODE_DONE:
+                closed_count += 1
+            else:
+                # Fallback remplissage
+                request["type_filling"] = mt5.ORDER_FILLING_RETURN
+                mt5.order_send(request)
+    
+    logger.warning(f"ACTION MANUELLE : {closed_count} positions fermées (Filtre: {filter_mode}).")
+
+def user_command_loop():
+    """Boucle d'écoute pour les commandes utilisateur en arrière-plan."""
+    while True:
+        try:
+            print("\n" + "═"*40)
+            print("  COMMANDES DE GESTION D'URGENCE")
+            print("  [1] TOUT FERMER")
+            print("  [2] FERMER LES GAGNANTS")
+            print("  [3] FERMER LES PERDANTS")
+            print("  [Q] ARRÊTER LE SCRIPT")
+            print("═"*40)
+            
+            choice = input("Option > ").strip().lower()
+            
+            if choice == '1':
+                close_all_filtered('all')
+            elif choice == '2':
+                close_all_filtered('winners')
+            elif choice == '3':
+                close_all_filtered('losers')
+            elif choice == 'q':
+                logger.critical("Interruption utilisateur : Arrêt total...")
+                os._exit(0)
+            else:
+                print("⚠️ Option invalide.")
+        except Exception as e:
+            print(f"Erreur commande : {e}")
+        time.sleep(0.5)
 
 def manage_positions():
     positions = mt5.positions_get()
@@ -324,6 +402,11 @@ if not mt5.initialize(path=MT5_PATH, login=LOGIN, password=PASSWORD, server=SERV
 
 risk.initialize()
 logger.info("=== SCRIPT DÉMARRÉ ===")
+
+# Lancer le thread d'interaction utilisateur
+cmd_thread = threading.Thread(target=user_command_loop, daemon=True)
+cmd_thread.start()
+logger.info("Thread de contrôle manuel activé.")
 
 while True:
     # Vérification globale du risque avant tout

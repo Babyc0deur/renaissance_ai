@@ -13,12 +13,13 @@ import joblib
 import os
 import warnings
 from datetime import datetime
+from tqdm import tqdm
 
 warnings.filterwarnings("ignore")
 
 MT5_PATH = r"C:\Program Files\MetaTrader 5\terminal64.exe"
 MODEL_DIR = "models_storage"
-TRAIN_SAMPLES = 100000
+TRAIN_SAMPLES = 1000000
 # TIMEFRAMES = {"M15": mt5.TIMEFRAME_M15, "H1": mt5.TIMEFRAME_H1}
 TIMEFRAMES = {"M15": mt5.TIMEFRAME_M15}
 
@@ -168,7 +169,7 @@ print(f"Walk-Forward sur {len(symbols)} actifs...\n")
 
 summary_results = []
 
-for symbol in symbols:
+for symbol in tqdm(symbols, desc="Analyse des actifs", unit="actif"):
     for tf_name, tf_code in TIMEFRAMES.items():
         rates = mt5.copy_rates_from_pos(symbol, tf_code, 0, TRAIN_SAMPLES)
         if rates is None or len(rates) < 2000:

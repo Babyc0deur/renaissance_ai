@@ -2,7 +2,6 @@ Voici le guide ultime pour déployer votre écosystème de trading Auto-Optimis�
 
 Étape 1 : Structure du projet (Windows)
 Créez un dossier C:\AI_HedgeFund\ avec l'arborescence suivante :
-/data/ (contiendra les exports .csv de MT5)
 /models/ (contiendra les cerveaux LSTM/CNN entraînés)
 ai_trading_server.py (Le serveur Flask)
 ai_hyper_optimizer.py (L'optimiseur génétique de paramètres)
