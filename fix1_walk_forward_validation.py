@@ -18,14 +18,15 @@ warnings.filterwarnings("ignore")
 
 MT5_PATH = r"C:\Program Files\MetaTrader 5\terminal64.exe"
 MODEL_DIR = "models_storage"
-TRAIN_SAMPLES = 30000
-TIMEFRAMES = {"M5": mt5.TIMEFRAME_M5, "M15": mt5.TIMEFRAME_M15}
+TRAIN_SAMPLES = 100000
+# TIMEFRAMES = {"M15": mt5.TIMEFRAME_M15, "H1": mt5.TIMEFRAME_H1}
+TIMEFRAMES = {"M15": mt5.TIMEFRAME_M15}
 
 # ─── Paramètres walk-forward ─────────────────────────────────────────
 TRAIN_RATIO = 0.70   # 70% des données pour entraîner
 VAL_RATIO   = 0.15   # 15% pour valider (sélection du modèle)
 TEST_RATIO  = 0.15   # 15% pour tester (évaluation finale, intouchable)
-MIN_TEST_SAMPLES = 200
+MIN_TEST_SAMPLES = 1000
 
 if not os.path.exists(MODEL_DIR):
     os.makedirs(MODEL_DIR)
@@ -95,12 +96,27 @@ def walk_forward_evaluate(df, features_list, n_splits=5):
 
         # Simulation sur données de TEST uniquement
         trades, equity = [], [10000.0]
-        for t, p in zip(y_test, preds):
+        session_profits = {'Asia': 0, 'London': 0, 'New York': 0, 'Other': 0}
+        times = pd.to_datetime(df_test['time'], unit='s')
+        
+        for t, p, time_val in zip(y_test, preds, times):
+            hour = time_val.hour
+            # Définition simple des sessions (Heure Serveur MT5)
+            if 0 <= hour < 8: session = "Asia"
+            elif 8 <= hour < 14: session = "London"
+            elif 14 <= hour < 22: session = "New York"
+            else: session = "Other"
+
             if p == 1:
-                # res = 60.0 if t == 1 else -30.0   # Ratio 1:2 réaliste (SL 30 pips, TP 60 pips par exemple)
-                res = 250.0 if t == 1 else -90.0  # Ratio 1:2 réaliste (SL 30 pips, TP 60 pips par exemple)
+                res = 200.0 if t == 1 else -50.0  # Ratio 1:3 réaliste
                 trades.append(res)
                 equity.append(equity[-1] + res)
+                session_profits[session] += res
+            elif p == -1:
+                res = 200.0 if t == -1 else -50.0
+                trades.append(res)
+                equity.append(equity[-1] + res)
+                session_profits[session] += res
 
         if len(trades) < 10:
             continue
@@ -108,23 +124,34 @@ def walk_forward_evaluate(df, features_list, n_splits=5):
         wins   = [r for r in trades if r > 0]
         losses = [r for r in trades if r <= 0]
         pf     = abs(sum(wins) / sum(losses)) if losses else float('inf')
+        trade_wr = (len(wins) / len(trades) * 100) if trades else 0.0
 
         results.append({
             'fold':        i,
-            'win_rate':    round(win_rate, 2),
+            'win_rate':    round(trade_wr, 2),
             'profit_factor': round(pf, 2),
             'trades':      len(trades),
             'net_profit':  round(sum(trades), 2),
+            'session_profits': session_profits
         })
 
     if not results:
         return None
+
+    avg_asia   = sum([r['session_profits']['Asia'] for r in results])
+    avg_london = sum([r['session_profits']['London'] for r in results])
+    avg_ny     = sum([r['session_profits']['New York'] for r in results])
+    
+    # Trouver la meilleure session
+    sessions_totals = {'Asia': avg_asia, 'London': avg_london, 'New York': avg_ny}
+    best_session = max(sessions_totals, key=sessions_totals.get)
 
     avg = {
         'Win Rate (OOS)':      f"{np.mean([r['win_rate'] for r in results]):.2f}%",
         'Profit Factor (OOS)': round(np.mean([r['profit_factor'] for r in results]), 2),
         'Trades/fold (avg)':   round(np.mean([r['trades'] for r in results])),
         'Net Profit (avg)':    round(np.mean([r['net_profit'] for r in results]), 2),
+        'Best Session':        f"{best_session} ({round(sessions_totals[best_session], 2)}$)",
         'Folds':               len(results),
     }
     return avg, results
@@ -132,12 +159,14 @@ def walk_forward_evaluate(df, features_list, n_splits=5):
 
 # ─── Boucle principale ────────────────────────────────────────────────
 if not mt5.initialize(MT5_PATH):
-    print("❌ Erreur MT5")
+    print("Erreur MT5")
     quit()
 
 symbols = [s.name for s in mt5.symbols_get()
            if s.trade_mode == mt5.SYMBOL_TRADE_MODE_FULL and s.visible]
-print(f"🚀 Walk-Forward sur {len(symbols)} actifs...\n")
+print(f"Walk-Forward sur {len(symbols)} actifs...\n")
+
+summary_results = []
 
 for symbol in symbols:
     for tf_name, tf_code in TIMEFRAMES.items():
@@ -146,7 +175,12 @@ for symbol in symbols:
             continue
 
         df = calculate_indicators(pd.DataFrame(rates))
-        df['target'] = (df['close'].shift(-5) > df['close']).astype(int)
+        # Target 3 classes (1: Achat, -1: Vente, 0: Neutre)
+        # On utilise une marge de 30% de l'ATR pour définir un mouvement significatif
+        margin = df['atr'] * 0.3
+        future_diff = df['close'].shift(-5) - df['close']
+        df['target'] = np.where(future_diff > margin, 1, 
+                       np.where(future_diff < -margin, -1, 0))
         df = df.dropna()
 
         features_list = [c for c in df.columns
@@ -154,7 +188,7 @@ for symbol in symbols:
 
         output = walk_forward_evaluate(df, features_list, n_splits=5)
         if output is None:
-            print(f"⚠️ {symbol} ({tf_name}) — walk_forward n'a pas pu évaluer (pas assez de trades/données).")
+            print(f"  {symbol} ({tf_name}) — walk_forward n'a pas pu évaluer (pas assez de trades/données).")
             continue
 
         avg_stats, fold_details = output
@@ -163,11 +197,34 @@ for symbol in symbols:
         wr  = float(avg_stats['Win Rate (OOS)'].replace('%', ''))
         pf  = avg_stats['Profit Factor (OOS)']
 
-        print(f"📊 {symbol} ({tf_name}) évalué -> OOS Win Rate: {avg_stats['Win Rate (OOS)']} | PF: {pf}")
+        print(f"  {symbol} ({tf_name}) évalué -> OOS Win Rate: {avg_stats['Win Rate (OOS)']} | PF: {pf} | Top Session: {avg_stats['Best Session']}")
 
-        if wr > 50.5 and pf > 1.05:
-            print(f"✅ {symbol} ({tf_name}) SAUVEGARDÉ !")
-            print(f"   Détail folds: {fold_details}")
+        saved = False
+        # if wr > 45.0 and pf > 1.05:
+        if wr > 40.0 and pf > 1.8:
+            saved = True
+            print(f"  [SAUVEGARDE] {symbol} ({tf_name}) !")
+            
+            # Affichage des détails des folds sous forme de tableau
+            folds_df = pd.DataFrame(fold_details)
+            folds_df['WinRate %'] = folds_df['win_rate']
+            folds_df['PF'] = folds_df['profit_factor']
+            folds_df['Asia ($)'] = folds_df['session_profits'].apply(lambda x: round(x.get('Asia', 0), 0))
+            folds_df['London ($)'] = folds_df['session_profits'].apply(lambda x: round(x.get('London', 0), 0))
+            folds_df['NewYork ($)'] = folds_df['session_profits'].apply(lambda x: round(x.get('New York', 0), 0))
+            
+            # Sélection et réordonnancement des colonnes pour le tableau
+            display_cols = ['fold', 'win_rate', 'profit_factor', 'trades', 'net_profit', 'Asia ($)', 'London ($)', 'NewYork ($)']
+            folds_df = folds_df[display_cols]
+            
+            print("   --- Détails des Folds (Out-of-Sample) ---")
+            try:
+                # Alignement total à GAUCHE pour tout (données + headers)
+                align = ["left"] * len(display_cols)
+                print(folds_df.to_markdown(index=False, tablefmt="simple", colalign=align).replace('\n', '\n   '))
+            except Exception:
+                print(folds_df.to_string(index=False, justify='left').replace('\n', '\n   '))
+            print("\n")
 
             # Entraîner le modèle final sur TOUTES les données
             X_all = df[features_list]
@@ -182,5 +239,29 @@ for symbol in symbols:
             joblib.dump({'tf': tf_code, 'features': features_list, 'stats': avg_stats},
                         os.path.join(MODEL_DIR, f"config_{symbol}.pkl"))
 
+        summary_results.append({
+            'Symbol': symbol,
+            'TF': tf_name,
+            'OOS Win Rate': avg_stats['Win Rate (OOS)'],
+            'Profit Factor': pf,
+            'Best Session': avg_stats['Best Session'],
+            'Saved': 'Oui' if saved else 'Non'
+        })
+
 mt5.shutdown()
-print("🏁 Walk-Forward terminé.")
+print("\n" + "="*70)
+print("RÉSUMÉ DES RÉSULTATS WALK-FORWARD")
+print("="*70)
+if summary_results:
+    df_res = pd.DataFrame(summary_results)
+    print(f"Nombre d'actifs analysés : {len(df_res)}")
+    try:
+        # Alignement total à GAUCHE pour tout
+        align = ["left"] * len(df_res.columns)
+        print(df_res.to_markdown(index=False, tablefmt="grid", colalign=align))
+    except Exception:
+        print(df_res.to_string(index=False, justify='left'))
+else:
+    print("Aucun résultat.")
+print("="*70)
+print("Walk-Forward terminé.\n")
