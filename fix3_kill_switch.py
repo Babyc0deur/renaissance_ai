@@ -33,15 +33,26 @@ class RiskManager:
         max_drawdown_pct:     float = 8.0,
         max_open_trades:      int   = 10,
         max_trades_per_day:   int   = 20,
+        target_buffet_pct:    float = 0.086,
+        target_soros_pct:     float = 0.107,
+        target_simons_pct:    float = 0.1846,
+        target_mckay_pct:     float = 0.317,
+        target_dennis_pct:     float = 0.4615,
     ):
         self.max_daily_loss_pct   = max_daily_loss_pct
         self.max_daily_loss_fixed = max_daily_loss_fixed
         self.max_drawdown_pct     = max_drawdown_pct
         self.max_open_trades      = max_open_trades
         self.max_trades_per_day   = max_trades_per_day
+        self.target_buffet_pct    = target_buffet_pct
+        self.target_soros_pct     = target_soros_pct
+        self.target_simons_pct    = target_simons_pct
+        self.target_mckay_pct     = target_mckay_pct
+        self.target_dennis_pct    = target_dennis_pct
 
         self._state = self._load_state()
         self._killed = False
+        self._targets_logged = {"buffet": False, "soros": False, "simons": False, "mckay": False}
 
     # ─── Persistance de l'état ────────────────────────────────────────
     def _load_state(self) -> dict:
@@ -135,6 +146,30 @@ class RiskManager:
         # 5. Nombre de trades du jour
         if self._state["trades_today"] >= self.max_trades_per_day:
             return False, f"Max trades/jour atteint ({self._state['trades_today']})"
+
+        # 6. Objectifs de Profit
+        daily_profit_pct = ((acc.equity - balance_open) / balance_open) * 100
+        
+        if daily_profit_pct >= self.target_dennis_pct:
+             return self._kill(
+                f"OBJECTIF RICHARD DENNIS ATTEINT ({daily_profit_pct:.4f}%) >= {self.target_dennis_pct}% - Fermeture session."
+            )
+        
+        if daily_profit_pct >= self.target_mckay_pct and not self._targets_logged["mckay"]:
+            logger.info(f"🏛️ OBJECTIF MCKAY ATTEINT : {daily_profit_pct:.4f}%")
+            self._targets_logged["mckay"] = True
+
+        if daily_profit_pct >= self.target_simons_pct and not self._targets_logged["simons"]:
+            logger.info(f"🧬 OBJECTIF SIMONS ATTEINT : {daily_profit_pct:.4f}%")
+            self._targets_logged["simons"] = True
+
+        if daily_profit_pct >= self.target_soros_pct and not self._targets_logged["soros"]:
+            logger.info(f"🏆 OBJECTIF SOROS ATTEINT : {daily_profit_pct:.4f}%")
+            self._targets_logged["soros"] = True
+            
+        if daily_profit_pct >= self.target_buffet_pct and not self._targets_logged["buffet"]:
+            logger.info(f"🏅 OBJECTIF BUFFET ATTEINT : {daily_profit_pct:.4f}%")
+            self._targets_logged["buffet"] = True
 
         return True, ""
 

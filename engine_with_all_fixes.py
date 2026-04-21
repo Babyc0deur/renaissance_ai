@@ -55,33 +55,34 @@ MAGIC     = 202604
 CACHE     = {}
 ERROR_COUNTS = {}
 MAX_SYMBOL_ERRORS = 10
+CONFIDENCE_THRESHOLD = 0.60 # Seuil de certitude requis (0.60 = 60%)
 
 risk = RiskManager(
     max_daily_loss_pct=100.0,
     max_daily_loss_fixed=5000.0,
     max_drawdown_pct=10.0,
     max_open_trades=1000,
-    max_trades_per_day=1000
+    max_trades_per_day=1000,
+    target_mckay_pct=0.317,
+    target_dennis_pct=0.4615
 )
 
 COOLDOWN = {}
 OPEN_POSITIONS = set()
 
 
-def compute_lot_size(symbol: str, sl_pips: int = 90) -> float:
+def compute_lot_size(symbol: str, sl_pips: int = 70) -> float:
     acc  = mt5.account_info()
     info = mt5.symbol_info(symbol)
     if acc is None or info is None:
         return 0.01
 
-    # Prudence : risque de 0.1% par defaut
+    # Prudence : risque de 0.107% par defaut
     risk_percent = 0.00107
     risk_amount = acc.balance * risk_percent
     
     # Ajustement dynamique du stop pour le calcul du lot
     current_sl_pips = sl_pips
-    if "XAU" in symbol:
-        current_sl_pips = 250 # On base le calcul du lot sur le nouveau SL de 250
     
     # Log levier au premier pass
     if not hasattr(compute_lot_size, "_logged"):
@@ -98,10 +99,6 @@ def compute_lot_size(symbol: str, sl_pips: int = 90) -> float:
     
     # lot = risk_amount / (distance_en_points / tick_size * tick_val)
     lot = risk_amount / ( (sl_distance / tick_size) * tick_val )
-    
-    # Adaptation spécifique demandée pour l'Or (XAU)
-    if "XAU" in symbol:
-        lot = lot / 10.0
     
     # Normalisation selon le broker (volume_step)
     step = info.volume_step
@@ -317,15 +314,10 @@ def open_trade(symbol: str, side: int):
     price = round(tick.ask if side == mt5.ORDER_TYPE_BUY else tick.bid, digits)
     
     # Respect du stops_level (distance minimale imposee par le broker)
-    min_dist = max(info.trade_stops_level, 90) * info.point
+    min_dist = max(info.trade_stops_level, 70) * info.point
     
-    if "XAU" in symbol:
-        sl_dist = 250 * info.point
-        tp_dist = 2000 * info.point
-        logger.info(f"Paramètres Spécifiques OR (XAU) : SL=250pts, TP=1000pts")
-    else:
-        sl_dist  = max(90 * info.point, min_dist)
-        tp_dist  = max(200 * info.point, min_dist * 2.5)
+    sl_dist  = max(70 * info.point, min_dist)
+    tp_dist  = max(200 * info.point, min_dist * 2.5)
 
     sl    = round(price - sl_dist if side == mt5.ORDER_TYPE_BUY else price + sl_dist, digits)
     tp    = round(price + tp_dist if side == mt5.ORDER_TYPE_BUY else price - tp_dist, digits)
@@ -409,16 +401,18 @@ cmd_thread.start()
 logger.info("Thread de contrôle manuel activé.")
 
 while True:
-    # Vérification globale du risque avant tout
     ok, reason = risk.can_trade()
     if not ok:
-        logger.warning(f"Trading suspendu : {reason}")
         if risk.is_killed:
-            logger.critical("Moteur arrêté par kill-switch.")
-            mt5.shutdown()
-            break
-        time.sleep(60)
-        continue
+            # Mode Sentinelle : On a fini la journée, mais on garde la connexion pour le dashboard
+            logger.warning(f"💎 MODE SENTINELLE ACTIF : {reason}")
+            # On laisse passer un peu de temps pour rafraîchir les stats mais on ne fait plus RIEN
+            time.sleep(30)
+            continue
+        else:
+            logger.warning(f"Trading suspendu temporairement : {reason}")
+            time.sleep(60)
+            continue
 
     manage_positions()
 
@@ -427,6 +421,9 @@ while True:
     with console.status("[bold green]⚡ RENAISSANCE AI: BALAYAGE DES ENVIRONS...[/bold green]", spinner="bouncingBar"):
         for f in configs:
             symbol = f.replace("config_", "").replace(".pkl", "")
+
+            if "XAU" in symbol or "GOLD" in symbol:
+                continue
 
             if ERROR_COUNTS.get(symbol, 0) >= MAX_SYMBOL_ERRORS:
                 continue
@@ -474,20 +471,28 @@ while True:
                 X        = df_feat[data['feats']].iloc[-1:]
                 X_scaled = data['s'].transform(X)
 
-                pred = data['m'].predict(X_scaled)[0]
-                if pred == 1:
+                probs = data['m'].predict_proba(X_scaled)[0]
+                # Ordre des classes généralement : [-1, 0, 1]
+                # Donc probs[0] = Vente, probs[1] = Neutre, probs[2] = Achat
+                
+                prob_sell = probs[0]
+                prob_buy  = probs[2]
+
+                if prob_buy >= CONFIDENCE_THRESHOLD:
                     can, why = risk.can_trade(symbol)
                     if can:
+                        logger.info(f"Signal ACHAT détecté pour {symbol} avec une confiance de {prob_buy:.2f}")
                         open_trade(symbol, mt5.ORDER_TYPE_BUY)
                     else:
                         logger.debug(f"{symbol} signal (Achat) ignoré : {why}")
-                elif pred == -1:
+                elif prob_sell >= CONFIDENCE_THRESHOLD:
                     can, why = risk.can_trade(symbol)
                     if can:
+                        logger.info(f"Signal VENTE détecté pour {symbol} avec une confiance de {prob_sell:.2f}")
                         open_trade(symbol, mt5.ORDER_TYPE_SELL)
                     else:
                         logger.debug(f"{symbol} signal (Vente) ignoré : {why}")
-                # Si pred == 0, on reste neutre
+                # Si aucune probabilité n'atteint le seuil, on reste neutre
 
                 ERROR_COUNTS[symbol] = 0
 
@@ -495,6 +500,6 @@ while True:
                 ERROR_COUNTS[symbol] = ERROR_COUNTS.get(symbol, 0) + 1
                 logger.error(f"{symbol} | Erreur ({ERROR_COUNTS[symbol]}/{MAX_SYMBOL_ERRORS}) : {e}")
 
-    with console.status("[bold cyan]⏳ MARCHÉS SCANNÉS — En attente d'opportunités (30s)...[/bold cyan]", spinner="dots"):
-        for _ in range(30):
+    with console.status("[bold cyan]⏳ MARCHÉS SCANNÉS — En attente d'opportunités (60s)...[/bold cyan]", spinner="dots"):
+        for _ in range(60):
             time.sleep(1)

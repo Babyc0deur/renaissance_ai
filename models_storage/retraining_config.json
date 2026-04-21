@@ -1,58 +1,55 @@
 {
-  "generated_at": "2026-04-20T17:55:55.324376",
-  "period_analyzed": "Aujourd'hui",
-  "total_trades": 194,
+  "generated_at": "2026-04-21T12:09:27.436900",
+  "period_analyzed": "Tout",
+  "total_trades": 788,
   "global_metrics": {
-    "win_rate": 35.57,
-    "profit_factor": 0.75,
-    "net_pnl": -1886.76,
-    "avg_win": 82.17,
-    "avg_loss": -60.45,
-    "ratio_gp": 1.36
+    "win_rate": 37.56,
+    "profit_factor": 1.01,
+    "net_pnl": 285.85,
+    "avg_win": 123.06,
+    "avg_loss": -73.46,
+    "ratio_gp": 1.68
   },
   "symbols_to_keep": [
-    "GBPCAD",
-    "CHFJPY",
-    "GBPNZD",
-    "NZDJPY",
-    "AUDJPY",
-    "AUDCAD",
-    "NZDCAD",
-    "NZDCHF",
-    "GBPCHF"
-  ],
-  "symbols_to_retrain": [
     "GBPUSD",
     "CADCHF",
-    "NZDUSD",
-    "AUDCHF",
-    "GBPJPY",
-    "GBPAUD",
-    "EURCAD",
-    "EURUSD",
-    "EURGBP",
-    "AUDNZD",
-    "AUDUSD",
-    "EURNZD",
-    "EURJPY",
     "EURCHF",
-    "CADJPY",
-    "USDJPY",
-    "XAUUSD",
-    "EURAUD",
+    "AUDUSD",
+    "GBPCHF",
+    "EURNZD",
     "USDCHF",
-    "USDCAD"
+    "USDJPY",
+    "EURGBP",
+    "EURUSD",
+    "NZDCHF"
   ],
-  "allowed_sessions": [],
+  "symbols_to_retrain": [
+    "XAUUSD",
+    "GBPCAD",
+    "USDCAD",
+    "AUDJPY",
+    "NZDCAD",
+    "AUDCHF",
+    "NZDUSD",
+    "NZDJPY",
+    "GBPNZD",
+    "GBPJPY",
+    "AUDNZD",
+    "EURCAD",
+    "AUDCAD",
+    "CHFJPY"
+  ],
+  "allowed_sessions": [
+    "New York"
+  ],
   "blocked_sessions": [
     "Asia",
     "London",
-    "New York",
     "Other"
   ],
   "suggested_params": {
-    "sl_points": 70,
-    "tp_points": 250,
+    "sl_points": 90,
+    "tp_points": 200,
     "train_samples": 100000,
     "min_win_rate": 35.0,
     "min_profit_factor": 1.2,
@@ -60,171 +57,171 @@
   },
   "session_performance": {
     "Asia": {
-      "trades": 0,
-      "win_rate": 0.0,
-      "pnl": 0
+      "trades": 10,
+      "win_rate": 10.0,
+      "pnl": -2063.29
     },
     "London": {
-      "trades": 48,
-      "win_rate": 22.9,
-      "pnl": -1050.2
+      "trades": 133,
+      "win_rate": 19.5,
+      "pnl": -1480.45
     },
     "New York": {
-      "trades": 146,
-      "win_rate": 39.7,
-      "pnl": -836.56
+      "trades": 622,
+      "win_rate": 42.0,
+      "pnl": 5290.46
     },
     "Other": {
-      "trades": 0,
-      "win_rate": 0.0,
-      "pnl": 0
+      "trades": 23,
+      "win_rate": 34.8,
+      "pnl": -1460.87
     }
   },
   "symbol_performance": {
-    "GBPCAD": {
-      "wr": 50.0,
-      "pnl": 418.34,
-      "trades": 10
-    },
-    "CHFJPY": {
-      "wr": 50.0,
-      "pnl": 411.55,
-      "trades": 6
-    },
-    "GBPNZD": {
-      "wr": 50.0,
-      "pnl": 333.3,
-      "trades": 14
-    },
     "GBPUSD": {
-      "wr": 28.6,
-      "pnl": 170.07,
-      "trades": 7
-    },
-    "NZDJPY": {
-      "wr": 75.0,
-      "pnl": 148.11,
-      "trades": 4
-    },
-    "AUDJPY": {
-      "wr": 66.7,
-      "pnl": 87.04,
-      "trades": 3
-    },
-    "AUDCAD": {
-      "wr": 75.0,
-      "pnl": 78.68,
-      "trades": 4
-    },
-    "NZDCAD": {
-      "wr": 50.0,
-      "pnl": 74.2,
-      "trades": 6
-    },
-    "NZDCHF": {
-      "wr": 66.7,
-      "pnl": 33.09,
-      "trades": 3
-    },
-    "GBPCHF": {
-      "wr": 75.0,
-      "pnl": 22.03,
-      "trades": 4
+      "wr": 40.0,
+      "pnl": 908.17,
+      "trades": 25
     },
     "CADCHF": {
-      "wr": 33.3,
-      "pnl": 12.97,
-      "trades": 3
-    },
-    "NZDUSD": {
-      "wr": 14.3,
-      "pnl": -30.54,
-      "trades": 7
-    },
-    "AUDCHF": {
-      "wr": 50.0,
-      "pnl": -36.93,
-      "trades": 4
-    },
-    "GBPJPY": {
-      "wr": 29.4,
-      "pnl": -37.95,
-      "trades": 17
-    },
-    "GBPAUD": {
-      "wr": 41.7,
-      "pnl": -46.28,
-      "trades": 12
-    },
-    "EURCAD": {
-      "wr": 50.0,
-      "pnl": -81.68,
-      "trades": 4
-    },
-    "EURUSD": {
-      "wr": 20.0,
-      "pnl": -103.92,
-      "trades": 5
-    },
-    "EURGBP": {
-      "wr": 50.0,
-      "pnl": -104.74,
-      "trades": 4
-    },
-    "AUDNZD": {
-      "wr": 25.0,
-      "pnl": -142.65,
-      "trades": 4
-    },
-    "AUDUSD": {
-      "wr": 40.0,
-      "pnl": -142.66,
-      "trades": 5
-    },
-    "EURNZD": {
-      "wr": 25.0,
-      "pnl": -193.55,
-      "trades": 8
-    },
-    "EURJPY": {
-      "wr": 28.6,
-      "pnl": -203.72,
-      "trades": 7
+      "wr": 63.6,
+      "pnl": 760.36,
+      "trades": 11
     },
     "EURCHF": {
-      "wr": 40.0,
-      "pnl": -227.57,
-      "trades": 5
+      "wr": 50.0,
+      "pnl": 707.3,
+      "trades": 12
     },
-    "CADJPY": {
-      "wr": 20.0,
-      "pnl": -261.95,
-      "trades": 5
+    "AUDUSD": {
+      "wr": 56.2,
+      "pnl": 587.18,
+      "trades": 16
     },
-    "USDJPY": {
-      "wr": 33.3,
-      "pnl": -346.59,
-      "trades": 9
+    "GBPCHF": {
+      "wr": 46.2,
+      "pnl": 573.55,
+      "trades": 13
     },
     "XAUUSD": {
-      "wr": 13.3,
-      "pnl": -393.56,
-      "trades": 15
+      "wr": 30.9,
+      "pnl": 512.19,
+      "trades": 178
+    },
+    "EURNZD": {
+      "wr": 40.0,
+      "pnl": 498.86,
+      "trades": 25
     },
     "EURAUD": {
-      "wr": 16.7,
-      "pnl": -416.21,
-      "trades": 6
+      "wr": 36.4,
+      "pnl": 483.58,
+      "trades": 22
+    },
+    "CADJPY": {
+      "wr": 38.9,
+      "pnl": 357.72,
+      "trades": 18
     },
     "USDCHF": {
-      "wr": 14.3,
-      "pnl": -439.12,
-      "trades": 7
+      "wr": 45.0,
+      "pnl": 326.45,
+      "trades": 20
+    },
+    "USDJPY": {
+      "wr": 47.6,
+      "pnl": 293.03,
+      "trades": 21
+    },
+    "EURGBP": {
+      "wr": 57.1,
+      "pnl": 234.26,
+      "trades": 14
+    },
+    "GBPCAD": {
+      "wr": 32.6,
+      "pnl": 226.4,
+      "trades": 46
+    },
+    "EURUSD": {
+      "wr": 47.8,
+      "pnl": 174.36,
+      "trades": 23
+    },
+    "NZDCHF": {
+      "wr": 55.6,
+      "pnl": 88.68,
+      "trades": 9
+    },
+    "GBPAUD": {
+      "wr": 38.5,
+      "pnl": 76.04,
+      "trades": 39
+    },
+    "EURJPY": {
+      "wr": 35.0,
+      "pnl": 74.82,
+      "trades": 20
     },
     "USDCAD": {
-      "wr": 0.0,
-      "pnl": -466.52,
-      "trades": 6
+      "wr": 30.8,
+      "pnl": -72.44,
+      "trades": 13
+    },
+    "AUDJPY": {
+      "wr": 46.7,
+      "pnl": -81.19,
+      "trades": 15
+    },
+    "NZDCAD": {
+      "wr": 44.8,
+      "pnl": -88.52,
+      "trades": 29
+    },
+    "AUDCHF": {
+      "wr": 57.1,
+      "pnl": -113.03,
+      "trades": 14
+    },
+    "NZDUSD": {
+      "wr": 18.5,
+      "pnl": -114.94,
+      "trades": 27
+    },
+    "NZDJPY": {
+      "wr": 52.9,
+      "pnl": -134.31,
+      "trades": 17
+    },
+    "GBPNZD": {
+      "wr": 32.6,
+      "pnl": -325.58,
+      "trades": 43
+    },
+    "GBPJPY": {
+      "wr": 24.4,
+      "pnl": -355.86,
+      "trades": 41
+    },
+    "AUDNZD": {
+      "wr": 33.3,
+      "pnl": -1036.02,
+      "trades": 15
+    },
+    "EURCAD": {
+      "wr": 38.1,
+      "pnl": -1046.1,
+      "trades": 21
+    },
+    "AUDCAD": {
+      "wr": 27.8,
+      "pnl": -1207.33,
+      "trades": 18
+    },
+    "CHFJPY": {
+      "wr": 43.5,
+      "pnl": -2021.78,
+      "trades": 23
     }
   }
 }

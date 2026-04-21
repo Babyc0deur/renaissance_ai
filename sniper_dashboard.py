@@ -623,14 +623,36 @@ def build_supervision_tab(refresh_idx):
         st.json(retraining_config)
 
 
-if mt5.initialize():
+# Identifiants de connexion (Synchronisés avec le moteur)
+LOGIN    = 5049384235
+PASSWORD = "LtS!OcK0"
+SERVER   = "MetaQuotes-Demo"
+
+def try_mt5_connect():
+    if mt5.initialize(login=LOGIN, password=PASSWORD, server=SERVER):
+        return True
+    # Si échec, on tente sans paramètres (cas où MT5 est déjà loggé manuellement)
+    if mt5.initialize():
+        return True
+    return False
+
+if try_mt5_connect():
+    # ─── PRÉPARATION DES ZONES D'AFFICHAGE (STABLE) ──────────────────
     st.markdown("<h1 style='text-align: center; color: #00d4ff; text-shadow: 0 0 15px #00d4ff;'>🛰️ RENAISSANCE AI | COMMAND CENTER</h1>", unsafe_allow_html=True)
     
     # Sidebar
     st.sidebar.markdown("### 🖥️ MODULE CONTROLS")
     refresh_rate = st.sidebar.slider("SYNC RATE (SEC)", 2, 30, 5)
     
-    placeholder = st.empty()
+    # Colonnes du haut (Ancres fixes)
+    t1, t2, t3, t4 = st.columns([1,1,1,1])
+    area_c1 = t1.empty()
+    area_c2 = t2.empty()
+    area_c3 = t3.empty()
+    area_c4 = t4.empty()
+    
+    # Onglets principaux (Ancre fixe)
+    main_display = st.empty()
     refresh_idx = 0
 
     while True:
@@ -639,30 +661,114 @@ if mt5.initialize():
         pos = mt5.positions_get()
         risk = get_risk_state()
         history = mt5.history_deals_get(datetime(2024, 1, 1), datetime.now())
-        stats = calculate_advanced_metrics(history)
+
+        if 'last_good_data' not in st.session_state:
+            st.session_state.last_good_data = None
 
         if acc is None:
-            st.error("⚠️ DATA LINK SEVERED (MT5 DISCONNECTED)")
-            time.sleep(5)
-            continue
+            if st.session_state.last_good_data:
+                # Utiliser les caches si MT5 est déconnecté temporairement
+                acc, pos, risk, history = st.session_state.last_good_data
+                st.sidebar.warning("📡 CONNEXION MT5 PERDUE - AFFICHAGE DERNIER ÉTAT")
+            else:
+                st.error("⚠️ DATA LINK SEVERED (INITIAL MT5 LINK REQUIRED)")
+                time.sleep(5)
+                continue
+        else:
+            # Sauvegarder l'état actuel comme "dernier bon état"
+            st.session_state.last_good_data = (acc, pos, risk, history)
 
-        with placeholder.container():
-            # ─── TOP STATUS BAR ─────────────────────────────────────────
-            t1, t2, t3, t4 = st.columns([1,1,1,1])
+        # Calculs
+        daily_pnl = acc.equity - (risk['balance_open'] if risk and risk['balance_open'] else acc.balance)
+        daily_profit_pct = (daily_pnl / risk['balance_open']) * 100 if risk and risk['balance_open'] else 0
+
+        # Maj Metrics (Injection directe)
+        area_c1.metric("TOTAL CAPITAL", f"{acc.balance:,.2f}$")
+        area_c2.metric("NET EQUITY", f"{acc.equity:,.2f}$ ({acc.profit:+.2f}$)")
+        area_c3.metric("DAILY PnL", f"{daily_pnl:+.2f}$")
+        
+        # Logique des objectifs (Calculs)
+        if 'last_reached' not in st.session_state:
+             st.session_state.last_reached = None
+
+        # Fonction interne pour l'animation d'emojis tombants
+        def emoji_rain(emoji_char):
+            st.markdown(f"""
+            <div style="position:fixed; top:0; left:0; width:100vw; height:100vh; pointer-events:none; z-index:9999;">
+                <style>
+                @keyframes rain {{
+                    0% {{ transform: translateY(-10vh) rotate(0deg); opacity: 1; }}
+                    100% {{ transform: translateY(100vh) rotate(360deg); opacity: 0; }}
+                }}
+                .emoji {{ position: absolute; font-size: 2rem; animation: rain 3s linear infinite; }}
+                </style>
+                {"".join([f'<div class="emoji" style="left:{i*7}%; animation-delay:{i*0.2}s; top:-10%;">{emoji_char}</div>' for i in range(15)])}
+            </div>
+            """, unsafe_allow_html=True)
+
+        p_buffet, p_soros, p_simons, p_mckay, p_dennis = 0.086, 0.107, 0.1846, 0.317, 0.4615
+        tgt_msg, tgt_color, current_reached = "En cours d'ascension...", "#00d4ff", None
+        
+        if daily_profit_pct >= p_dennis:
+            tgt_msg, tgt_color, current_reached = "🐢 RICHARD DENNIS ATTEINT", "#00ff88", "dennis"
+        elif daily_profit_pct >= p_mckay:
+            tgt_msg, tgt_color, current_reached = "🏛️ OBJECTIF MCKAY ATTEINT", "#ff00ff", "mckay"
+        elif daily_profit_pct >= p_simons:
+            tgt_msg, tgt_color, current_reached = "🧬 OBJECTIF SIMONS ATTEINT", "#00ff88", "simons"
+        elif daily_profit_pct >= p_soros:
+            tgt_msg, tgt_color, current_reached = "🏆 OBJECTIF SOROS ATTEINT", "#FFD700", "soros"
+        elif daily_profit_pct >= p_buffet:
+            tgt_msg, tgt_color, current_reached = "👍 OBJECTIF BUFFET ATTEINT", "#FF9900", "buffet"
             
-            with t1:
-                st.metric("TOTAL CAPITAL", f"{acc.balance:,.2f}$")
-            with t2:
-                # Formatage demandé par l'utilisateur (Equity + Profit entre parenthèses)
-                st.metric("NET EQUITY", f"{acc.equity:,.2f}$ ({acc.profit:+.2f}$)")
-            with t3:
-                daily_pnl = acc.equity - (risk['balance_open'] if risk and risk['balance_open'] else acc.balance)
-                st.metric("DAILY PnL", f"{daily_pnl:+.2f}$", delta_color="normal")
-            with t4:
-                ks_color = "🟢" if not (risk and acc.equity < (risk['balance_open'] * 0.95)) else "🔴"
-                st.markdown(f"<div class='status-box'><b>KILL-SWITCH</b><br><span style='font-size: 1.5rem;'>{ks_color} ACTIVE</span></div>", unsafe_allow_html=True)
+        if current_reached and st.session_state.last_reached != current_reached:
+             if current_reached == "buffet":
+                 st.toast("🏅 Objectif Buffet atteint ! Bien démarré.", icon="🏅")
+             elif current_reached == "soros":
+                 st.balloons()
+                 st.toast("🏆 Objectif Soros atteint ! On accélère.", icon="🏆")
+             elif current_reached == "simons":
+                 emoji_rain("🧬")
+                 st.toast("🧬 Objectif Simons atteint ! Précision chirurgicale.", icon="🧬")
+             elif current_reached == "mckay":
+                 st.balloons()
+                 emoji_rain("🏛️")
+                 st.toast("🏛️ Objectif McKay atteint ! Niveau Institutionnel.", icon="🏛️")
+             elif current_reached == "dennis":
+                 st.balloons()
+                 emoji_rain("🐢")
+                 st.toast("🐢 RICHARD DENNIS ATTEINT : SESSION DE GÉNIE TERMINÉE !", icon="🐢")
+             
+             st.session_state.last_reached = current_reached
+             
+        fill_pct = min(100.0, max(0.0, (daily_profit_pct / p_dennis) * 100))
+        m1, m2, m3, m4 = (p_buffet/p_dennis)*100, (p_soros/p_dennis)*100, (p_simons/p_dennis)*100, (p_mckay/p_dennis)*100
 
-            # ─── MAIN TABS ──────────────────────────────────────────────
+        # Maj Objectifs (Injection DIRECTE dans area_c4 sans container)
+        area_c4.markdown(f"""
+        <div style="background: rgba(30, 33, 48, 0.4); padding: 12px; border-radius: 12px; border-left: 5px solid {tgt_color}; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 5px;">
+                <span style="font-size: 13px; color:#aaa; font-weight:bold;">🎯 OBJECTIFS</span>
+                <span style="font-size: 14px; color:{tgt_color}; font-weight:bold; font-family:'Orbitron';">{daily_profit_pct:+.3f}%</span>
+            </div>
+            <div style="position: relative; height: 12px; font-size:8px; color: #ccc; margin-bottom: 2px;">
+                <span style="position:absolute; left:{m1}%; transform:translateX(-50%);">B</span>
+                <span style="position:absolute; left:{m2}%; transform:translateX(-50%);">So</span>
+                <span style="position:absolute; left:{m3}%; transform:translateX(-50%);">Si</span>
+                <span style="position:absolute; left:{m4}%; transform:translateX(-50%);">Mc</span>
+                <span style="position:absolute; right:0;">RD</span>
+            </div>
+            <div style="width: 100%; height: 10px; background: rgba(255,255,255,0.05); border-radius: 5px; overflow: hidden; position:relative; border: 1px solid rgba(255,255,255,0.1);">
+                <div style="width: {fill_pct}%; height: 100%; background: linear-gradient(90deg, #00d4ff, {tgt_color}); transition: width 0.5s;"></div>
+                <div style="position:absolute; left: {m1}%; top:0; width:1px; height:100%; background:rgba(255,255,255,0.8);"></div>
+                <div style="position:absolute; left: {m2}%; top:0; width:1px; height:100%; background:rgba(255,255,255,0.8);"></div>
+                <div style="position:absolute; left: {m3}%; top:0; width:1px; height:100%; background:rgba(255,255,255,0.8);"></div>
+                <div style="position:absolute; left: {m4}%; top:0; width:1px; height:100%; background:rgba(255,255,255,0.8);"></div>
+            </div>
+        </div>
+        """, unsafe_allow_html=True)
+
+        # Onglets principaux (Persistent)
+        with main_display.container():
             tab_hud, tab_scanner, tab_intel = st.tabs(["⚡ REAL-TIME HUD", "📡 MARKET SCANNER", "🧠 SUPERVISION & ANALYSE"])
 
             with tab_hud:
